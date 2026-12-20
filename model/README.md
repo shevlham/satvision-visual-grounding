@@ -1,14 +1,16 @@
 # Model: Gemma 4 12B + LoRA untuk DIOR-RSVG
 
 ```
-training/    gemma4_qlora_dior_kaggle.ipynb  notebook fine-tuning dan evaluasi (Kaggle, GPU 2x T4), lengkap dengan keluaran
-evaluation/  qwen3vl_zeroshot_EXCERPT.py     ringkasan kode Qwen3-VL 8B zero-shot (bukan skrip utuh)
-             eval_local_EXCERPT.py           ringkasan eval_local.py untuk model Q4_K_M di laptop (bukan skrip utuh)
-serving/     start_model.bat                 menjalankan llama-server + Tailscale Funnel di Windows
-results/     finetuned_test_1000.csv         hasil per sampel (1.000 sampel uji, model fine-tuned NF4)
-             finetuned_per_category.csv      ringkasan per kelas
-             train_loss.csv                  loss pelatihan (189 langkah)
-adapter/     adapter_config.json, README.md  konfigurasi adapter LoRA (bobot tidak disertakan)
+training/    gemma4_zeroshot_dior_kaggle.ipynb   Gemma 4 12B zero-shot (Kaggle, GPU 2x T4), 4-bit NF4
+             gemma4_qlora_dior_kaggle.ipynb      fine-tuning QLoRA dan evaluasi (Kaggle, GPU 2x T4), lengkap dengan keluaran
+             qwen3vl_zeroshot_dior_kaggle.ipynb  Qwen3-VL 8B zero-shot, fp16 (tersimpan dengan SMOKE=True, ubah ke False untuk 1.000 sampel)
+evaluation/  eval_local.py                       evaluasi model Q4_K_M di laptop lewat llama-server
+serving/     start_model.bat                     menjalankan llama-server + Tailscale Funnel di Windows
+results/     finetuned_test_1000.csv             hasil per sampel, Gemma fine-tuned NF4 (Kaggle)
+             finetuned_per_category.csv          ringkasan per kelas (Gemma fine-tuned NF4)
+             train_loss.csv                      loss pelatihan (189 langkah)
+             q4_laptop_test_1000.csv / .json     hasil per sampel, Gemma fine-tuned Q4_K_M (laptop, model yang dipakai web)
+adapter/     adapter_config.json, README.md      konfigurasi dan model card adapter LoRA (bobot ada di Releases)
 ```
 
 ## Ringkasan pengaturan
@@ -37,8 +39,8 @@ model/adapter/
 
 Berkas ini diabaikan oleh `.gitignore` (`*.safetensors`), jadi tidak akan ikut ter-commit.
 
-## Yang belum ada di repo ini
-- Notebook Gemma 4 12B zero-shot (belum tersedia saat repo disusun).
-- `eval_local.py` dan notebook Qwen3-VL versi asli utuh (yangV ada hanya ringkasan, berkas bertanda `_EXCERPT`).
-- Bobot adapter ada di GitHub Releases (lihat bagian di atas), tidak di folder repo.
-- Perintah konversi ke GGUF.
+## Catatan
+- Gemma 4 12B zero-shot dan fine-tuned sama-sama dimuat 4-bit NF4 (compute bf16); Qwen3-VL 8B dimuat fp16 tanpa kuantisasi.
+- Hasil per sampel Gemma zero-shot dan Qwen3-VL zero-shot tidak disimpan sebagai berkas terpisah di repo ini; angkanya ada di keluaran notebook masing-masing di Kaggle.
+- Perintah konversi ke GGUF belum disertakan.
+- Bobot adapter ada di GitHub Releases (lihat bagian "Unduh adapter"), tidak di folder repo.

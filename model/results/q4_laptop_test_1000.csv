@@ -1,0 +1,1001 @@
+i,image,category,text,parsed,iou
+0,16318.jpg,Expressway-toll-station,A slender expressway toll station in the middle,True,0.9134
+1,02847.jpg,overpass,A overpass is above the red vehicle,True,0.4692
+2,00721.jpg,tenniscourt,A green and gray tennis court,True,0.3914
+3,18897.jpg,stadium,A stadium in the middle,True,0.9177
+4,07079.jpg,bridge,The bridge is on the upper right of the tiny gray vehicle,True,0.8962
+5,06289.jpg,baseballfield,The baseball field on the lower left,True,0.808
+6,05754.jpg,airplane,The airplane at the bottom,True,0.9239
+7,03621.jpg,vehicle,A vehicle is similar in size to the vehicle on the right,True,0.0
+8,18770.jpg,overpass,The overpass is on the lower right of the vehicle on the top,True,0.0398
+9,02603.jpg,vehicle,A vehicle on the upper right,True,0.7321
+10,17301.jpg,harbor,A tiny gray and black harbor,True,0.8841
+11,18871.jpg,groundtrackfield,The tiny oval ground track field,True,0.6174
+12,22929.jpg,harbor,A harbor is on the lower right of the ship on the top,True,0.4635
+13,13816.jpg,overpass,The overpass at the bottom,True,0.0
+14,02235.jpg,vehicle,The vehicle is on the right of the gray and black stadium,True,0.0
+15,15045.jpg,bridge,The tiny bridge in the middle,True,0.5291
+16,10682.jpg,groundtrackfield,The ground track field is in the stadium in the middle,True,0.8538
+17,00876.jpg,basketballcourt,The basketball court is on the right of the vehicle on the upper left,True,0.3897
+18,00838.jpg,Expressway-Service-area,A expressway service area at the bottom,True,0.0831
+19,02413.jpg,chimney,The small chimney,True,0.9699
+20,05638.jpg,Expressway-Service-area,The expressway service area on the right,True,0.0734
+21,06000.jpg,vehicle,A vehicle on the lower right,True,0.0
+22,12764.jpg,overpass,A overpass on the lower right,True,0.4416
+23,15307.jpg,basketballcourt,The basketball court in the middle,True,0.0
+24,00745.jpg,vehicle,A blue and black vehicle,True,0.5377
+25,14250.jpg,vehicle,The vehicle on the upper left,True,0.0
+26,05169.jpg,vehicle,A gray and black vehicle at the bottom,True,0.7008
+27,18263.jpg,golffield,A golf field in the middle,True,0.8351
+28,16567.jpg,windmill,The windmill on the lower right,True,0.3798
+29,17915.jpg,trainstation,The slender large train station in the middle,True,0.9255
+30,13810.jpg,basketballcourt,A basketball court is on the upper right of the tennis court in the middle,True,0.2473
+31,10598.jpg,airplane,A airplane at the bottom,True,0.0102
+32,05692.jpg,vehicle,The vehicle on the right,True,0.6173
+33,11327.jpg,vehicle,The vehicle is below the white and gray rounded huge storage tank,True,0.5899
+34,15024.jpg,ship,A large ship,True,0.9533
+35,07141.jpg,vehicle,A vehicle on the upper right,True,0.0
+36,20766.jpg,vehicle,The vehicle on the left,True,0.5864
+37,22359.jpg,baseballfield,The baseball field is on the upper right of the tennis court in the middle,True,0.9327
+38,00212.jpg,vehicle,The vehicle is in the middle,True,0.3805
+39,19349.jpg,ship,A ship on the lower left,True,0.4923
+40,20677.jpg,baseballfield,The baseball field on the right,True,0.9029
+41,04123.jpg,windmill,The large windmill,True,0.858
+42,17799.jpg,windmill,The windmill on the upper left,True,0.2512
+43,10693.jpg,bridge,The bridge on the top,True,0.0
+44,08613.jpg,tenniscourt,A tennis court is a little smaller than the blue tennis court,True,0.1631
+45,07138.jpg,storagetank,A storage tank at the bottom,True,0.8445
+46,04040.jpg,vehicle,A vehicle is on the right of the vehicle on the left,True,0.8184
+47,05558.jpg,trainstation,The large red and gray train station on the left,True,0.5556
+48,19452.jpg,trainstation,The slender train station in the middle,True,0.2738
+49,08527.jpg,tenniscourt,A tennis court in the middle,True,0.3708
+50,02598.jpg,airplane,A airplane on the right,True,0.847
+51,02377.jpg,airplane,A airplane is below the airplane on the top,True,0.977
+52,09610.jpg,trainstation,A train station is below the tiny ground track field on the top,True,0.4237
+53,02477.jpg,vehicle,A vehicle on the upper right,True,0.8662
+54,09135.jpg,vehicle,The vehicle on the left,True,0.726
+55,21742.jpg,Expressway-toll-station,A blue and gray expressway toll station,True,0.8977
+56,08697.jpg,Expressway-Service-area,A expressway service area on the top,True,0.8526
+57,15357.jpg,harbor,A harbor is on the upper right of the bridge on the lower right,True,0.2822
+58,06840.jpg,trainstation,The gray train station,True,0.2197
+59,20700.jpg,Expressway-toll-station,The expressway toll station is on the upper left of the overpass on the lower right,True,0.0
+60,01182.jpg,windmill,The windmill on the upper right,True,0.01
+61,18591.jpg,bridge,A bridge on the right,True,0.0
+62,11523.jpg,windmill,A windmill on the lower left,True,0.1639
+63,13625.jpg,airport,The large airport in the middle,True,0.9079
+64,03195.jpg,windmill,A windmill on the upper right,True,0.4591
+65,09582.jpg,golffield,A green large golf field,True,0.9824
+66,02030.jpg,airplane,The airplane on the right,True,0.9599
+67,14019.jpg,bridge,The bridge is on the lower right of the tiny vehicle,True,0.0
+68,07513.jpg,bridge,A bridge is above the small bridge,True,0.748
+69,21277.jpg,groundtrackfield,A ground track field on the upper right,True,0.0
+70,16010.jpg,bridge,A bridge on the left,True,0.5733
+71,15737.jpg,trainstation,The gray train station on the lower right,True,0.2313
+72,22750.jpg,golffield,The green and black large golf field,True,0.9544
+73,22141.jpg,groundtrackfield,The orange and red ground track field,True,0.6464
+74,09177.jpg,airport,A cyan airport,True,0.7275
+75,14684.jpg,tenniscourt,A tennis court on the right,True,0.0
+76,05026.jpg,windmill,A windmill on the right,True,0.1679
+77,18001.jpg,tenniscourt,A tennis court on the upper left,True,0.9375
+78,01804.jpg,tenniscourt,The tennis court on the top,True,0.0
+79,01230.jpg,golffield,A green golf field,True,0.8649
+80,16862.jpg,harbor,The harbor in the middle,True,0.7232
+81,05888.jpg,windmill,A windmill on the left,True,0.2878
+82,19762.jpg,vehicle,A vehicle is driving on the large overpass,True,0.7278
+83,07419.jpg,groundtrackfield,A ground track field is on the lower right of the ground track field in the middle,True,0.0
+84,02060.jpg,vehicle,The vehicle is parked in the large expressway service area,True,0.4794
+85,21959.jpg,overpass,A overpass in the middle,True,0.0
+86,06009.jpg,overpass,The overpass is much bigger than the tiny expressway toll station on the upper left,True,0.0537
+87,22280.jpg,groundtrackfield,A small ground track field,True,0.8024
+88,02589.jpg,Expressway-Service-area,A expressway service area on the left,True,0.7992
+89,09610.jpg,basketballcourt,The basketball court is on the left of the tiny blue ground track field on the top,True,0.0
+90,07141.jpg,airplane,A airplane is on the lower left of the vehicle on the upper right,True,0.7143
+91,11409.jpg,ship,A large ship,True,0.9049
+92,16220.jpg,groundtrackfield,A ground track field is on the upper left of the large baseball field on the right,True,0.9611
+93,21383.jpg,bridge,A bridge at the bottom,True,0.0
+94,09244.jpg,baseballfield,The baseball field on the right,True,0.9471
+95,04224.jpg,vehicle,The vehicle on the lower left,True,0.4389
+96,09369.jpg,storagetank,The storage tank is a little smaller than the large storage tank,True,0.0
+97,09038.jpg,baseballfield,A large baseball field,True,0.9691
+98,05431.jpg,baseballfield,The baseball field on the upper left,True,0.9186
+99,17133.jpg,windmill,The windmill on the upper right,True,0.6436
+100,06881.jpg,windmill,The windmill on the lower right,True,0.4649
+101,17930.jpg,baseballfield,The baseball field is in the orange stadium on the lower left,True,0.21
+102,17446.jpg,vehicle,The tiny vehicle,True,0.1504
+103,16533.jpg,stadium,A stadium is on the left of the green and red ground track field,True,0.957
+104,01847.jpg,dam,A large dam in the middle,True,0.7727
+105,15501.jpg,vehicle,The vehicle is a little bigger than the vehicle on the right,True,0.5602
+106,16211.jpg,tenniscourt,The tennis court on the right,True,0.843
+107,04429.jpg,Expressway-Service-area,A expressway service area on the right,True,0.7353
+108,13560.jpg,vehicle,The vehicle in the middle,True,0.8827
+109,18577.jpg,bridge,A bridge is on the lower right of the vehicle on the upper left,True,0.9654
+110,06286.jpg,vehicle,The gray vehicle,True,0.0
+111,04245.jpg,tenniscourt,A green and gray rectangular tennis court in the middle,True,0.8241
+112,11618.jpg,vehicle,A vehicle on the right,True,0.688
+113,09597.jpg,dam,A large slender dam in the middle,True,0.0903
+114,06961.jpg,ship,The white and gray small ship,True,0.8612
+115,16327.jpg,vehicle,A vehicle is on the lower right of the vehicle on the lower left,True,0.7945
+116,17561.jpg,windmill,A orange and red windmill,True,0.0
+117,14135.jpg,airplane,The airplane on the lower left,True,0.9341
+118,05661.jpg,groundtrackfield,The large orange ground track field on the left,True,0.9531
+119,17459.jpg,trainstation,The train station is on the right of the large overpass,True,0.0456
+120,08253.jpg,bridge,A bridge is a little smaller than the airport on the upper right,True,0.0
+121,21598.jpg,ship,The ship is on the left of the small harbor,True,0.0
+122,19632.jpg,trainstation,The blue and gray slender train station in the middle,True,0.6372
+123,19864.jpg,vehicle,The vehicle is above the basketball court at the bottom,True,0.0
+124,01457.jpg,Expressway-Service-area,The expressway service area is on the right of the small overpass on the lower left,True,0.8965
+125,05909.jpg,groundtrackfield,The tiny oval ground track field on the lower right,True,0.6256
+126,21088.jpg,stadium,A stadium has the tiny baseball field on the lower right,True,0.347
+127,00881.jpg,airplane,A airplane on the top,True,0.9576
+128,20655.jpg,bridge,A green and gray small bridge,True,0.7441
+129,07982.jpg,baseballfield,A baseball field on the upper left,True,0.9101
+130,10125.jpg,tenniscourt,The tennis court on the upper right,True,0.945
+131,06901.jpg,overpass,A slender overpass,True,0.0
+132,01719.jpg,vehicle,The tiny vehicle,True,0.5725
+133,05472.jpg,vehicle,The vehicle on the top,True,0.792
+134,23401.jpg,baseballfield,A baseball field on the left,True,0.7222
+135,14376.jpg,baseballfield,A baseball field on the left,True,0.3178
+136,22535.jpg,tenniscourt,A tennis court on the upper right,True,0.5133
+137,18303.jpg,baseballfield,The baseball field is a little smaller than the baseball field in the middle,True,0.3191
+138,07959.jpg,airplane,The airplane in the middle,True,0.9055
+139,05494.jpg,overpass,A slender small gray overpass,True,0.687
+140,16723.jpg,golffield,The golf field on the lower right,True,0.0
+141,12591.jpg,groundtrackfield,The red ground track field,True,0.0
+142,10010.jpg,bridge,A bridge is on the lower right of the tiny overpass on the upper right,True,0.0
+143,22730.jpg,vehicle,A vehicle is on the left of the slender tiny gray expressway toll station,True,0.1325
+144,23446.jpg,ship,A tiny ship at the bottom,True,0.0419
+145,16381.jpg,storagetank,A small storage tank on the upper right,True,0.832
+146,11518.jpg,overpass,A overpass is on the upper right of the gray stadium in the middle,True,0.0
+147,03712.jpg,tenniscourt,The tennis court is below the rectangular basketball court,True,0.214
+148,06856.jpg,bridge,The large bridge in the middle,True,0.5607
+149,06344.jpg,golffield,The golf field in the middle,True,0.9637
+150,19005.jpg,bridge,The bridge is similar in size to the bridge on the top,True,0.0
+151,14251.jpg,golffield,The golf field in the middle,True,0.9781
+152,13672.jpg,ship,A ship is above the vehicle on the lower left,True,0.0013
+153,06786.jpg,harbor,The harbor on the lower right,True,0.3546
+154,19082.jpg,windmill,A windmill on the top,True,0.2192
+155,14894.jpg,vehicle,A vehicle is on the upper right of the gray bridge in the middle,True,0.472
+156,10849.jpg,bridge,A tiny bridge on the top,True,0.0754
+157,23060.jpg,groundtrackfield,A ground track field is below the yellow and orange ground track field,True,0.0
+158,14875.jpg,vehicle,The vehicle is below the cyan and gray ship,True,0.5337
+159,10094.jpg,bridge,The bridge is on the upper left of the expressway service area in the middle,True,0.0
+160,09185.jpg,airport,The airport is above the tiny bridge,True,0.8507
+161,05650.jpg,baseballfield,A baseball field on the top,True,0.9572
+162,03571.jpg,bridge,The gray large bridge in the middle,True,0.8603
+163,12885.jpg,baseballfield,The small baseball field,True,0.937
+164,12461.jpg,bridge,The gray bridge in the middle,True,0.3913
+165,02339.jpg,Expressway-toll-station,A large expressway toll station,True,0.2027
+166,19286.jpg,airport,A gray airport,True,0.7615
+167,01255.jpg,overpass,A overpass is on the right of the vehicle at the bottom,True,0.1052
+168,22125.jpg,vehicle,The vehicle is on the right of the small vehicle,True,0.0
+169,02806.jpg,airplane,A large gray airplane,True,0.9445
+170,03974.jpg,vehicle,A vehicle is on the upper left of the blue expressway toll station,True,0.6651
+171,15992.jpg,overpass,A overpass in the middle,True,0.6973
+172,04169.jpg,golffield,The green golf field in the middle,True,0.9447
+173,20296.jpg,vehicle,The vehicle on the lower right,True,0.6458
+174,17373.jpg,Expressway-Service-area,A expressway service area is on the lower right of the overpass in the middle,True,0.5172
+175,10687.jpg,tenniscourt,A rectangular green and gray tennis court on the lower right,True,0.4229
+176,15172.jpg,bridge,The bridge on the right,True,0.0231
+177,01664.jpg,vehicle,A vehicle is a little bigger than the vehicle at the bottom,True,0.0
+178,09716.jpg,baseballfield,A baseball field is on the lower right of the green and orange ground track field,True,0.8486
+179,09640.jpg,bridge,A bridge is above the white and gray vehicle in the middle,True,0.9008
+180,15169.jpg,vehicle,The blue and black vehicle,True,0.8396
+181,11767.jpg,golffield,The golf field is on the upper left of the expressway service area on the lower left,True,0.0
+182,13410.jpg,basketballcourt,The basketball court on the right,True,0.9577
+183,06482.jpg,windmill,A windmill on the top,True,0.6306
+184,14081.jpg,trainstation,The large train station,True,0.97
+185,22112.jpg,vehicle,A vehicle is on the upper left of the blue storage tank,True,0.0
+186,00367.jpg,groundtrackfield,The oval ground track field,True,0.0
+187,17371.jpg,baseballfield,The baseball field is much bigger than the baseball field at the bottom,True,0.3242
+188,18367.jpg,vehicle,A tiny vehicle on the top,True,0.0
+189,02938.jpg,vehicle,A vehicle on the lower right,True,0.0
+190,17396.jpg,tenniscourt,A small orange tennis court on the lower right,True,0.5484
+191,22733.jpg,chimney,The frustum of a cone gray chimney,True,0.9031
+192,13633.jpg,baseballfield,A baseball field in the middle,True,0.9644
+193,19163.jpg,Expressway-Service-area,The large expressway service area,True,0.429
+194,06878.jpg,vehicle,A vehicle is much smaller than the vehicle on the right,True,0.7972
+195,19656.jpg,vehicle,A vehicle in the middle,True,0.0
+196,16347.jpg,overpass,The overpass on the lower left,True,0.0597
+197,08608.jpg,airplane,The blue and gray airplane,True,0.9123
+198,02847.jpg,vehicle,The vehicle is driving on the large overpass,True,0.7183
+199,07529.jpg,vehicle,A vehicle on the upper right,True,0.7568
+200,10991.jpg,overpass,A overpass is on the upper left of the vehicle at the bottom,True,0.0277
+201,04082.jpg,ship,The ship in the middle,True,0.9792
+202,11413.jpg,storagetank,A storage tank on the upper left,True,0.7015
+203,00114.jpg,airplane,The airplane on the left,True,0.8341
+204,18398.jpg,golffield,The gray golf field,True,0.7258
+205,22520.jpg,trainstation,The large train station at the bottom,True,0.3757
+206,18349.jpg,vehicle,The vehicle on the left,True,0.2778
+207,06808.jpg,groundtrackfield,A ground track field is in the large stadium,True,0.7546
+208,12626.jpg,ship,The ship is a little bigger than the ship on the top,True,0.0
+209,19410.jpg,overpass,A overpass is much smaller than the overpass at the bottom,True,0.0
+210,04628.jpg,Expressway-toll-station,A blue expressway toll station,True,0.8101
+211,12816.jpg,groundtrackfield,A orange and red ground track field,True,0.0
+212,23388.jpg,golffield,The large golf field,True,0.9424
+213,02712.jpg,vehicle,A white and gray vehicle,True,0.6809
+214,22389.jpg,Expressway-toll-station,A small expressway toll station in the middle,True,0.0849
+215,15941.jpg,airport,The airport in the middle,True,0.8651
+216,07637.jpg,ship,The ship on the lower right,True,0.9084
+217,21571.jpg,bridge,The long bridge,True,0.9645
+218,16309.jpg,vehicle,A vehicle on the top,True,0.7826
+219,15491.jpg,windmill,The windmill in the middle,True,0.1848
+220,05172.jpg,storagetank,The rounded storage tank in the middle,True,0.9158
+221,09448.jpg,bridge,The tiny cyan and gray bridge,True,0.0
+222,19428.jpg,bridge,A bridge on the upper left,True,0.0
+223,04204.jpg,vehicle,The vehicle is much smaller than the vehicle on the lower left,True,0.0
+224,13672.jpg,harbor,The large harbor,True,0.9569
+225,19931.jpg,stadium,A stadium on the top,True,0.8433
+226,13436.jpg,vehicle,A vehicle on the upper right,True,0.7141
+227,00014.jpg,storagetank,The storage tank is on the left of the storage tank on the far right,True,0.944
+228,15222.jpg,basketballcourt,A basketball court on the right,True,0.913
+229,08252.jpg,windmill,A gray windmill in the middle,True,0.5196
+230,12322.jpg,vehicle,The tiny vehicle,True,0.0
+231,00562.jpg,vehicle,A vehicle on the upper right,True,0.6501
+232,02853.jpg,vehicle,The red vehicle,True,0.6633
+233,09209.jpg,airplane,A airplane is below the white and gray vehicle,True,0.869
+234,22605.jpg,golffield,The golf field is above the ground track field at the bottom,True,0.4837
+235,21321.jpg,stadium,A stadium in the middle,True,0.7688
+236,20689.jpg,windmill,The windmill on the upper left,True,0.652
+237,07832.jpg,bridge,The bridge on the upper right,True,0.0
+238,06155.jpg,bridge,A bridge is on the left of the tiny vehicle,True,0.8055
+239,01501.jpg,Expressway-Service-area,A expressway service area on the left,True,0.9047
+240,06204.jpg,vehicle,The gray vehicle,True,0.0
+241,22579.jpg,bridge,A gray tiny bridge,True,0.0
+242,14376.jpg,baseballfield,The baseball field is similar in size to the baseball field on the left,True,0.0
+243,02197.jpg,airplane,A large blue and gray airplane,True,0.931
+244,18654.jpg,basketballcourt,The basketball court on the right,True,0.947
+245,12247.jpg,ship,The ship on the right,True,0.0
+246,20922.jpg,overpass,The overpass is on the upper right of the vehicle on the lower left,True,0.9567
+247,01796.jpg,vehicle,A vehicle is a little bigger than the vehicle on the left,True,0.0
+248,19381.jpg,vehicle,The vehicle on the top,True,0.0
+249,13507.jpg,tenniscourt,The tennis court on the lower left,True,0.7873
+250,19542.jpg,vehicle,A gray vehicle on the top,True,0.4084
+251,03213.jpg,airport,A large red and gray airport in the middle,True,0.6249
+252,03285.jpg,baseballfield,A large baseball field,True,0.0
+253,16833.jpg,overpass,A large overpass,True,0.9416
+254,11968.jpg,overpass,A gray large overpass,True,0.8831
+255,13953.jpg,vehicle,A tiny vehicle on the lower left,True,0.0
+256,04291.jpg,baseballfield,A baseball field on the top,True,0.0
+257,06857.jpg,vehicle,A vehicle on the upper right,True,0.0
+258,13364.jpg,vehicle,The vehicle on the top,True,0.839
+259,22430.jpg,windmill,The windmill on the lower left,True,0.3034
+260,15440.jpg,windmill,A windmill on the lower right,True,0.5262
+261,10706.jpg,vehicle,A vehicle at the bottom,True,0.5804
+262,05483.jpg,vehicle,The blue vehicle,True,0.0
+263,13672.jpg,harbor,The harbor is on the right of the red vehicle,True,0.5192
+264,19266.jpg,vehicle,A vehicle on the top,True,0.3531
+265,18592.jpg,overpass,A overpass is on the lower left of the gray stadium in the middle,True,0.0
+266,17602.jpg,ship,A large ship,True,0.2907
+267,05231.jpg,vehicle,The red vehicle,True,0.5297
+268,18174.jpg,Expressway-toll-station,A gray expressway toll station on the lower left,True,0.0
+269,07891.jpg,airplane,The large airplane in the middle,True,0.9602
+270,10081.jpg,Expressway-toll-station,The white tiny expressway toll station,True,0.0
+271,17167.jpg,overpass,A overpass on the top,True,0.0
+272,09444.jpg,baseballfield,A baseball field on the top,True,0.8247
+273,11072.jpg,groundtrackfield,The ground track field is on the right of the small orange baseball field,True,0.9735
+274,23102.jpg,bridge,The long bridge,True,0.9406
+275,13073.jpg,vehicle,The vehicle is on the right of the harbor at the bottom,True,0.659
+276,11358.jpg,basketballcourt,A gray large basketball court,True,0.9697
+277,03114.jpg,Expressway-toll-station,A large blue expressway toll station,True,0.898
+278,06382.jpg,baseballfield,The baseball field on the upper right,True,0.876
+279,05783.jpg,vehicle,A vehicle at the bottom,True,0.0
+280,01666.jpg,vehicle,The vehicle is on the upper right of the overpass in the middle,True,0.0
+281,08557.jpg,vehicle,The white and gray vehicle,True,0.7905
+282,00613.jpg,overpass,A large gray overpass in the middle,True,0.9643
+283,15002.jpg,bridge,A gray bridge,True,0.0
+284,14088.jpg,windmill,The windmill on the left,True,0.3952
+285,05941.jpg,airplane,A airplane is below the airplane on the right,True,0.0
+286,15004.jpg,vehicle,A blue and white vehicle,True,0.5951
+287,05687.jpg,Expressway-toll-station,A blue small expressway toll station,True,0.9542
+288,00222.jpg,groundtrackfield,The green ground track field at the bottom,True,0.8722
+289,01843.jpg,dam,The dam is on the left of the ship on the right,True,0.5583
+290,18070.jpg,harbor,A harbor is similar in size to the harbor on the right,True,0.0
+291,16082.jpg,tenniscourt,A tennis court at the bottom,True,0.8163
+292,01543.jpg,tenniscourt,A large rectangular tennis court,True,0.9604
+293,05902.jpg,vehicle,The vehicle on the top,True,0.0
+294,01756.jpg,ship,The large ship,True,0.7795
+295,23223.jpg,tenniscourt,The tennis court is below the basketball court on the left,True,0.0
+296,00865.jpg,tenniscourt,A rectangular tennis court in the middle,True,0.9219
+297,22081.jpg,basketballcourt,A basketball court is on the upper right of the vehicle on the lower right,True,0.7591
+298,08362.jpg,dam,A large dam in the middle,True,0.0864
+299,01838.jpg,baseballfield,A baseball field on the lower left,True,0.8749
+300,13010.jpg,airport,A gray large airport,True,0.7462
+301,06125.jpg,tenniscourt,A tennis court on the right,True,0.9258
+302,07151.jpg,tenniscourt,A tennis court is on the lower left of the baseball field on the right,True,0.0
+303,17108.jpg,bridge,The slender bridge in the middle,True,0.2622
+304,12231.jpg,overpass,A overpass on the upper left,True,0.3445
+305,05536.jpg,airplane,The airplane on the left,True,0.7519
+306,03384.jpg,airplane,A airplane on the top,True,0.8885
+307,18443.jpg,vehicle,A vehicle on the left,True,0.713
+308,22680.jpg,trainstation,The train station is on the upper left of the overpass on the lower right,True,0.2112
+309,14524.jpg,vehicle,A vehicle is on the left of the vehicle on the right,True,0.7627
+310,14658.jpg,Expressway-Service-area,A expressway service area is much smaller than the bridge in the middle,True,0.0
+311,11922.jpg,ship,A ship is on the upper left of the ship on the upper right,True,0.6889
+312,06254.jpg,windmill,The windmill on the upper left,True,0.481
+313,20085.jpg,vehicle,The vehicle on the left,True,0.766
+314,11929.jpg,windmill,The windmill on the left,True,0.7872
+315,20714.jpg,windmill,A windmill on the lower right,True,0.4085
+316,10275.jpg,trainstation,A slender gray train station,True,0.6226
+317,04986.jpg,overpass,A overpass is below the green and gray slender airport in the middle,True,0.0
+318,02426.jpg,vehicle,The vehicle is a little bigger than the vehicle on the right,True,0.7237
+319,02479.jpg,ship,A gray and black ship,True,0.9354
+320,16806.jpg,chimney,The tiny chimney,True,0.7673
+321,10902.jpg,windmill,The windmill at the bottom,True,0.547
+322,09016.jpg,vehicle,The vehicle on the left,True,0.5267
+323,10710.jpg,basketballcourt,The basketball court at the bottom,True,0.4297
+324,10420.jpg,tenniscourt,A tennis court is on the right of the tennis court on the lower left,True,0.8806
+325,11743.jpg,airplane,The airplane on the lower right,True,0.96
+326,22198.jpg,dam,A small dam at the bottom,True,0.4861
+327,18576.jpg,airport,A airport is below the small golf field,True,0.6191
+328,01428.jpg,storagetank,The storage tank on the lower right,True,0.0
+329,17210.jpg,harbor,The gray harbor,True,0.4432
+330,16673.jpg,stadium,The stadium on the upper right,True,0.8907
+331,16469.jpg,airport,A small airport,True,0.276
+332,02527.jpg,storagetank,A large storage tank,True,0.8927
+333,01571.jpg,baseballfield,A baseball field on the left,True,0.9091
+334,10150.jpg,Expressway-toll-station,The expressway toll station is on the upper right of the vehicle on the left,True,0.869
+335,18558.jpg,baseballfield,A orange baseball field on the lower right,True,0.8956
+336,08587.jpg,airplane,The airplane on the right,True,0.9635
+337,20519.jpg,basketballcourt,A basketball court on the left,True,0.2866
+338,22136.jpg,windmill,The windmill in the middle,True,0.4793
+339,02783.jpg,tenniscourt,A tennis court on the top,True,0.94
+340,06409.jpg,ship,The ship on the lower left,True,0.7549
+341,05016.jpg,trainstation,A slender train station,True,0.4373
+342,04985.jpg,Expressway-toll-station,The blue expressway toll station,True,0.7767
+343,13626.jpg,overpass,The overpass is a little smaller than the gray tiny expressway toll station,True,0.1062
+344,11320.jpg,dam,A dam is on the lower right of the orange and gray bridge,True,0.0
+345,03638.jpg,windmill,A blue and black windmill,True,0.5158
+346,04809.jpg,vehicle,The small vehicle,True,0.0
+347,11635.jpg,baseballfield,A baseball field on the right,True,0.9133
+348,06446.jpg,airport,A gray airport,True,0.5655
+349,22468.jpg,vehicle,The vehicle on the lower left,True,0.6302
+350,01938.jpg,groundtrackfield,The ground track field is in the gray stadium in the middle,True,0.9201
+351,11212.jpg,vehicle,The vehicle on the upper left,True,0.7868
+352,20723.jpg,harbor,A harbor on the upper left,True,0.5131
+353,22131.jpg,Expressway-toll-station,A expressway toll station is on the left of the gray vehicle on the right,True,0.8466
+354,21978.jpg,baseballfield,A baseball field on the top,True,0.1374
+355,13976.jpg,airplane,A airplane on the upper right,True,0.0
+356,02512.jpg,Expressway-toll-station,A blue expressway toll station in the middle,True,0.9482
+357,01358.jpg,vehicle,The vehicle in the middle,True,0.8422
+358,16601.jpg,trainstation,A train station in the middle,True,0.3363
+359,13693.jpg,Expressway-Service-area,The expressway service area at the bottom,True,0.8779
+360,21462.jpg,windmill,A windmill on the lower right,True,0.6314
+361,00446.jpg,windmill,The windmill on the upper left,True,0.2396
+362,02401.jpg,vehicle,A vehicle on the top,True,0.785
+363,19239.jpg,dam,The large dam in the middle,True,0.8236
+364,21775.jpg,baseballfield,The baseball field in the middle,True,0.0
+365,06084.jpg,ship,A ship on the right,True,0.7826
+366,04318.jpg,vehicle,A yellow and gray vehicle,True,0.8626
+367,10242.jpg,vehicle,A vehicle on the lower right,True,0.0
+368,12242.jpg,airport,The gray airport,True,0.9203
+369,12110.jpg,vehicle,A vehicle is on the upper left of the basketball court at the bottom,True,0.0
+370,05523.jpg,vehicle,The vehicle is on the lower right of the tennis court on the lower left,True,0.0
+371,22222.jpg,Expressway-Service-area,The expressway service area is on the left of the vehicle on the upper right,True,0.2473
+372,10125.jpg,basketballcourt,A basketball court on the upper left,True,0.8683
+373,23148.jpg,tenniscourt,The tennis court at the bottom,True,0.0
+374,01536.jpg,vehicle,The vehicle is on the upper right of the large basketball court,True,0.6919
+375,04278.jpg,groundtrackfield,The ground track field is on the upper right of the baseball field on the lower left,True,0.9454
+376,09587.jpg,overpass,A gray overpass,True,0.1134
+377,00077.jpg,basketballcourt,A basketball court in the top,True,0.7966
+378,09858.jpg,vehicle,The vehicle on the right,True,0.0
+379,06857.jpg,vehicle,The vehicle on the right,True,0.0
+380,20073.jpg,overpass,A overpass is above the oval orange and red ground track field on the lower left,True,0.0
+381,20103.jpg,Expressway-toll-station,The gray small expressway toll station,True,0.918
+382,11447.jpg,airplane,A blue and gray airplane in the middle,True,0.8473
+383,07295.jpg,golffield,A golf field in the middle,True,0.9602
+384,10704.jpg,groundtrackfield,The ground track field on the top,True,0.193
+385,17749.jpg,airport,The slender airport,True,0.1961
+386,18615.jpg,vehicle,A vehicle is on the left of the vehicle on the right,True,0.4348
+387,20049.jpg,golffield,The golf field is above the dam at the bottom,True,0.9568
+388,14119.jpg,groundtrackfield,A ground track field is a little smaller than the ground track field on the left,True,0.7246
+389,16871.jpg,stadium,A tiny cyan and gray stadium,True,0.7304
+390,18313.jpg,overpass,A overpass is on the lower right of the overpass on the top,True,0.0
+391,12268.jpg,golffield,A green golf field in the middle,True,0.7636
+392,04025.jpg,stadium,The stadium has the oval red ground track field,True,0.5594
+393,04976.jpg,vehicle,The vehicle in the middle,True,0.0
+394,07609.jpg,vehicle,A vehicle is on the upper right of the vehicle on the left,True,0.7776
+395,05606.jpg,airplane,A airplane on the right,True,0.9718
+396,01521.jpg,ship,A large ship,True,0.8945
+397,14761.jpg,groundtrackfield,The ground track field is above the ground track field at the bottom,True,0.0
+398,18757.jpg,stadium,The stadium is above the gray vehicle at the bottom,True,0.9306
+399,13724.jpg,baseballfield,The baseball field on the upper left,True,0.7494
+400,01583.jpg,airplane,The airplane is above the airplane on the lower left,True,0.0
+401,19120.jpg,windmill,The windmill on the left,True,0.6886
+402,07943.jpg,basketballcourt,The purple basketball court,True,0.963
+403,01480.jpg,baseballfield,The baseball field on the top,True,0.0
+404,01333.jpg,bridge,The slender gray bridge in the middle,True,0.7466
+405,14880.jpg,vehicle,The vehicle on the lower left,True,0.4509
+406,11997.jpg,baseballfield,The baseball field in the middle,True,0.0081
+407,12695.jpg,groundtrackfield,The ground track field on the right,True,0.6834
+408,21907.jpg,overpass,The slender gray overpass,True,0.7897
+409,13453.jpg,Expressway-toll-station,A expressway toll station is on the lower left of the vehicle on the upper right,True,0.0
+410,04070.jpg,vehicle,The vehicle on the top,True,0.0
+411,01477.jpg,vehicle,The vehicle in the middle,True,0.7602
+412,12818.jpg,bridge,A bridge on the upper right,True,0.0
+413,02066.jpg,airport,A gray airport,True,0.9017
+414,21862.jpg,windmill,The windmill on the lower right,True,0.1128
+415,04877.jpg,groundtrackfield,A ground track field is in the gray stadium,True,0.9364
+416,01774.jpg,bridge,The small gray and black bridge,True,0.8008
+417,15157.jpg,bridge,A bridge is on the lower left of the ship on the right,True,0.0
+418,01765.jpg,Expressway-toll-station,A red expressway toll station in the middle,True,0.8688
+419,17257.jpg,baseballfield,The large baseball field,False,0.0
+420,22145.jpg,vehicle,A vehicle on the upper left,True,0.6091
+421,06072.jpg,airport,A orange and gray airport,True,0.6869
+422,10180.jpg,ship,A large ship,True,0.7631
+423,03101.jpg,baseballfield,A baseball field on the upper right,True,0.8659
+424,22874.jpg,airport,A airport in the middle,True,0.6891
+425,14433.jpg,ship,A ship in the middle,True,0.9153
+426,06317.jpg,vehicle,The gray and black vehicle,True,0.0
+427,14754.jpg,stadium,The large stadium,True,0.7162
+428,15134.jpg,baseballfield,The baseball field on the upper right,True,0.8994
+429,01077.jpg,vehicle,A gray and black vehicle in the middle,True,0.0
+430,15755.jpg,groundtrackfield,A ground track field is on the upper left of the tiny baseball field,True,0.0
+431,02092.jpg,baseballfield,A baseball field in the middle,True,0.8647
+432,10597.jpg,vehicle,A vehicle at the bottom,True,0.0
+433,16779.jpg,dam,A large dam,True,0.8114
+434,14876.jpg,baseballfield,The baseball field is on the upper left of the orange and red baseball field,True,0.0
+435,14336.jpg,trainstation,The large train station,True,0.7186
+436,13216.jpg,overpass,A overpass is on the lower left of the large train station on the right,True,0.6008
+437,07992.jpg,basketballcourt,A large red basketball court on the right,True,0.893
+438,06724.jpg,vehicle,A vehicle on the upper left,True,0.5733
+439,05292.jpg,baseballfield,A baseball field on the lower right,True,0.9531
+440,17124.jpg,windmill,The windmill on the upper left,True,0.355
+441,18270.jpg,baseballfield,A baseball field on the upper left,True,0.969
+442,07950.jpg,vehicle,A tiny vehicle,True,0.0
+443,06137.jpg,groundtrackfield,The ground track field is on the left of the green and orange baseball field,True,0.9581
+444,06861.jpg,bridge,The gray small bridge,True,0.3946
+445,10013.jpg,storagetank,A storage tank on the left,True,0.0
+446,03332.jpg,vehicle,A vehicle at the bottom,True,0.7666
+447,16458.jpg,baseballfield,The baseball field is on the lower right of the baseball field on the left,True,0.915
+448,07662.jpg,vehicle,A vehicle on the upper left,True,0.659
+449,11480.jpg,ship,A ship at the bottom,True,0.0
+450,07991.jpg,basketballcourt,A basketball court at the bottom,True,0.2948
+451,19181.jpg,groundtrackfield,The ground track field on the right,True,0.0
+452,01887.jpg,airport,A large airport,True,0.7139
+453,00312.jpg,tenniscourt,The tennis court on the right,True,0.4452
+454,11507.jpg,overpass,The overpass on the top,True,0.7287
+455,15820.jpg,overpass,A overpass is above the vehicle at the bottom,True,0.8875
+456,14285.jpg,groundtrackfield,The yellow and orange ground track field,True,0.0
+457,02553.jpg,vehicle,The vehicle at the bottom,True,0.7807
+458,01911.jpg,harbor,The harbor is above the tiny gray and black ship,True,0.0
+459,13645.jpg,chimney,The chimney on the upper right,True,0.4832
+460,05514.jpg,trainstation,The small train station in the middle,True,0.0682
+461,12772.jpg,vehicle,A vehicle is a little smaller than the vehicle on the lower left,True,0.0
+462,03398.jpg,vehicle,A vehicle on the left,True,0.6947
+463,08834.jpg,windmill,A gray huge windmill,True,0.3617
+464,22654.jpg,basketballcourt,The large basketball court,True,0.0
+465,01789.jpg,vehicle,The vehicle on the upper left,True,0.7239
+466,22611.jpg,stadium,The red and gray large stadium,True,0.6373
+467,06282.jpg,vehicle,The vehicle at the bottom,True,0.8441
+468,09365.jpg,overpass,The overpass is on the left of the small vehicle,True,0.9531
+469,07294.jpg,bridge,A gray tiny bridge,True,0.1814
+470,04076.jpg,storagetank,A rounded storage tank,True,0.8942
+471,11079.jpg,golffield,The gray golf field,True,0.9725
+472,21374.jpg,baseballfield,A baseball field on the left,True,0.8889
+473,13753.jpg,Expressway-toll-station,The cyan and gray expressway toll station,True,0.0
+474,17967.jpg,baseballfield,A baseball field on the lower left,True,0.9832
+475,07722.jpg,bridge,A gray bridge,True,0.0
+476,15565.jpg,overpass,A slender overpass in the middle,True,0.877
+477,16697.jpg,bridge,The bridge is on the left of the bridge on the lower right,True,0.0
+478,13406.jpg,windmill,The windmill at the bottom,True,0.7267
+479,00254.jpg,harbor,The harbor is on the left of the large ship,True,0.9352
+480,17069.jpg,chimney,A chimney at the bottom,True,0.8055
+481,20953.jpg,Expressway-toll-station,The gray expressway toll station,True,0.0
+482,14097.jpg,vehicle,The vehicle on the right,True,0.8863
+483,07645.jpg,stadium,The stadium has the orange and red ground track field in the middle,True,0.8388
+484,16924.jpg,stadium,A gray tiny stadium,True,0.654
+485,02631.jpg,vehicle,The vehicle is on the right of the vehicle on the lower left,True,0.0
+486,22580.jpg,trainstation,The slender small gray train station,True,0.8885
+487,03463.jpg,basketballcourt,A basketball court on the left,True,0.9368
+488,02958.jpg,tenniscourt,The tennis court on the top,True,0.136
+489,22867.jpg,vehicle,A vehicle is on the upper right of the vehicle on the right,True,0.0
+490,02730.jpg,windmill,The windmill on the top,True,0.2071
+491,18907.jpg,trainstation,The blue and gray train station in the middle,True,0.9422
+492,07018.jpg,vehicle,A vehicle at the bottom,True,0.6163
+493,07209.jpg,dam,A orange and gray dam in the middle,True,0.349
+494,15386.jpg,ship,The ship is on the lower right of the large train station,True,0.8815
+495,05454.jpg,groundtrackfield,The ground track field is in the huge stadium,True,0.8095
+496,18299.jpg,overpass,A tiny overpass,False,0.0
+497,08683.jpg,stadium,A gray stadium in the middle,True,0.698
+498,05281.jpg,chimney,The chimney on the right,True,0.0
+499,17551.jpg,tenniscourt,A tennis court is on the lower left of the large oval ground track field,True,0.1603
+500,16191.jpg,dam,The huge dam,True,0.6988
+501,21910.jpg,overpass,A tiny overpass at the bottom,True,0.3341
+502,06827.jpg,golffield,The golf field is on the right of the expressway toll station on the lower left,True,0.2252
+503,12768.jpg,Expressway-toll-station,The expressway toll station on the upper left,True,0.0
+504,06477.jpg,ship,A ship is on the lower right of the ship on the upper right,True,0.7142
+505,23222.jpg,vehicle,The vehicle at the bottom,True,0.763
+506,23269.jpg,Expressway-toll-station,The expressway toll station is on the upper left of the slender overpass,True,0.0
+507,21687.jpg,stadium,The red stadium,True,0.7893
+508,01362.jpg,bridge,A bridge is on the left of the tiny vehicle on the lower right,True,0.0
+509,02368.jpg,baseballfield,The baseball field on the top,True,0.9233
+510,16194.jpg,baseballfield,A baseball field on the upper left,True,0.9392
+511,07112.jpg,storagetank,A rounded tiny storage tank,True,0.8698
+512,01199.jpg,vehicle,A vehicle is on the lower right of the small expressway toll station,True,0.0
+513,00125.jpg,windmill,A windmill on the upper left,True,0.3519
+514,08452.jpg,vehicle,The vehicle is on the upper left of the vehicle on the lower right,True,0.0
+515,19708.jpg,vehicle,The vehicle is on the upper left of the baseball field on the upper right,True,0.0
+516,03324.jpg,dam,The gray huge dam in the middle,True,0.9147
+517,16259.jpg,vehicle,The vehicle is much bigger than the vehicle on the lower right,True,0.0
+518,06759.jpg,golffield,A green golf field,True,0.7386
+519,18891.jpg,overpass,A overpass is on the left of the vehicle on the right,True,0.6124
+520,11186.jpg,overpass,A gray overpass in the middle,True,0.9792
+521,14015.jpg,chimney,The chimney is on the lower right of the vehicle on the top,True,0.0055
+522,18028.jpg,airport,The green airport on the left,True,0.0
+523,10824.jpg,ship,The ship on the upper right,True,0.7682
+524,14250.jpg,tenniscourt,A tennis court is on the left of the rectangular basketball court,True,0.1215
+525,00325.jpg,chimney,The frustum of a cone large chimney in the left,True,0.8591
+526,01938.jpg,stadium,The stadium has the ground track field in the middle,True,0.4598
+527,22690.jpg,baseballfield,A baseball field on the lower right,True,0.913
+528,17611.jpg,vehicle,A vehicle at the bottom,True,0.9151
+529,23169.jpg,dam,A dam in the middle,True,0.9423
+530,03896.jpg,vehicle,A vehicle on the right,True,0.7692
+531,13822.jpg,groundtrackfield,A ground track field is above the basketball court on the lower left,True,0.9674
+532,00986.jpg,vehicle,A vehicle in the middle,True,0.7114
+533,21393.jpg,ship,The slender ship,True,0.9069
+534,09345.jpg,vehicle,A vehicle is a little bigger than the vehicle on the lower left,True,0.0
+535,14849.jpg,baseballfield,A baseball field on the right,True,0.9076
+536,14040.jpg,harbor,A harbor on the upper left,True,0.9354
+537,03857.jpg,basketballcourt,The large basketball court,True,0.9486
+538,10868.jpg,Expressway-Service-area,A expressway service area is on the left of the vehicle on the upper right,True,0.8711
+539,03260.jpg,windmill,The windmill on the top,True,0.8167
+540,01126.jpg,airport,The huge airport in the middle,True,0.9789
+541,07839.jpg,stadium,A gray stadium,True,0.748
+542,09244.jpg,baseballfield,The baseball field at the bottom,True,0.936
+543,23089.jpg,ship,The large ship,True,0.9081
+544,20377.jpg,baseballfield,A green and gray baseball field,True,0.0
+545,22106.jpg,basketballcourt,A basketball court is on the lower right of the yellow and orange baseball field on the top,True,0.2149
+546,01082.jpg,golffield,A golf field on the right,True,0.9796
+547,23088.jpg,windmill,A large gray windmill,True,0.1534
+548,09121.jpg,chimney,A chimney on the top,True,0.7422
+549,05440.jpg,baseballfield,The baseball field at the bottom,True,0.9024
+550,17403.jpg,windmill,The windmill is a little bigger than the cyan windmill,True,0.0
+551,06444.jpg,dam,A gray and black dam,True,0.4089
+552,17047.jpg,baseballfield,The baseball field at the bottom,True,0.0
+553,02604.jpg,golffield,The golf field at the bottom,True,0.9296
+554,09006.jpg,bridge,The bridge in the middle,True,0.8354
+555,19961.jpg,overpass,The overpass is on the upper left of the vehicle on the right,True,0.5406
+556,14213.jpg,harbor,A harbor on the right,True,0.0
+557,22711.jpg,baseballfield,A baseball field is on the upper right of the tiny basketball court at the bottom,True,0.9434
+558,22478.jpg,ship,The ship is on the right of the ship on the left,True,0.0
+559,15810.jpg,baseballfield,A baseball field on the top,True,0.8906
+560,19140.jpg,vehicle,The vehicle in the middle,True,0.6953
+561,04023.jpg,dam,The large dam,True,0.711
+562,06092.jpg,chimney,The chimney in the middle,True,0.9308
+563,22217.jpg,Expressway-toll-station,A expressway toll station is on the lower right of the green tiny ground track field,True,0.0
+564,04224.jpg,vehicle,A vehicle on the left,True,0.6747
+565,20490.jpg,vehicle,The blue vehicle on the left,True,0.5358
+566,20797.jpg,baseballfield,The baseball field is a little smaller than the baseball field on the right,True,0.8428
+567,04596.jpg,tenniscourt,A tennis court on the upper right,True,0.898
+568,22666.jpg,groundtrackfield,The blue and green large ground track field in the middle,True,0.9841
+569,10449.jpg,vehicle,The vehicle on the left,True,0.7787
+570,00717.jpg,baseballfield,A baseball field on the lower right,True,0.761
+571,04652.jpg,ship,The ship is on the lower left of the tiny ship,True,0.9103
+572,08409.jpg,Expressway-toll-station,The small expressway toll station on the right,True,0.6416
+573,20031.jpg,vehicle,The vehicle is below the baseball field on the top,True,0.0
+574,10441.jpg,overpass,A large overpass,True,0.8264
+575,20545.jpg,baseballfield,A green and yellow baseball field,True,0.0
+576,17124.jpg,windmill,A windmill on the upper right,True,0.3468
+577,22205.jpg,Expressway-Service-area,The expressway service area at the bottom,True,0.6993
+578,18739.jpg,vehicle,The vehicle is much smaller than the vehicle on the upper left,True,0.4801
+579,06387.jpg,overpass,A overpass is below the vehicle on the upper left,True,0.0601
+580,04113.jpg,trainstation,The large train station in the middle,True,0.872
+581,20163.jpg,bridge,The bridge on the left,True,0.6686
+582,17903.jpg,stadium,A stadium is on the right of the blue and gray vehicle,True,0.9641
+583,02749.jpg,windmill,The windmill on the left,True,0.1531
+584,09659.jpg,baseballfield,The baseball field is above the baseball field in the middle,True,0.0
+585,22427.jpg,Expressway-toll-station,A expressway toll station is on the upper right of the large gray basketball court on the lower left,True,0.0
+586,01060.jpg,baseballfield,A baseball field is on the upper right of the oval large ground track field at the bottom,True,0.8532
+587,22052.jpg,airport,A airport is below the tiny bridge on the top,True,0.916
+588,11869.jpg,ship,The tiny ship,True,0.0
+589,05738.jpg,vehicle,The vehicle on the lower right,True,0.0
+590,05191.jpg,storagetank,The storage tank is similar in size to the storage tank on the right,True,0.803
+591,20927.jpg,vehicle,The vehicle on the lower right,True,0.8882
+592,11540.jpg,vehicle,The vehicle is a little smaller than the vehicle on the top,True,0.0
+593,08875.jpg,storagetank,The storage tank on the right,True,0.9444
+594,07783.jpg,tenniscourt,A tennis court is on the lower right of the small tennis court,True,0.0
+595,21051.jpg,harbor,The harbor is on the lower left of the small harbor,True,0.244
+596,20368.jpg,baseballfield,The baseball field is above the oval ground track field,True,0.1326
+597,22404.jpg,bridge,A bridge on the lower right,True,0.0
+598,05882.jpg,windmill,The windmill on the top,True,0.426
+599,05749.jpg,vehicle,A vehicle on the lower left,True,0.0
+600,00659.jpg,storagetank,The orange large rounded storage tank,True,0.9396
+601,16835.jpg,vehicle,The small vehicle,True,0.0
+602,05044.jpg,trainstation,A orange and gray train station,True,0.3363
+603,10071.jpg,baseballfield,A small baseball field,True,0.0
+604,08310.jpg,overpass,A tiny overpass,True,0.5379
+605,07154.jpg,vehicle,The vehicle on the lower left,True,0.0
+606,22209.jpg,vehicle,The vehicle is a little smaller than the white airplane,True,0.8869
+607,01796.jpg,vehicle,The vehicle on the left,True,0.0
+608,19786.jpg,bridge,The bridge on the right,True,0.0
+609,07156.jpg,Expressway-Service-area,The expressway service area in the middle,True,0.8771
+610,08923.jpg,dam,A gray dam,True,0.9211
+611,16364.jpg,vehicle,The tiny vehicle,True,0.8793
+612,12884.jpg,Expressway-toll-station,A tiny expressway toll station,True,0.0
+613,10099.jpg,windmill,A windmill on the right,True,0.2434
+614,17353.jpg,tenniscourt,The tennis court on the upper right,True,0.0
+615,21632.jpg,vehicle,A vehicle on the lower right,True,0.6863
+616,08384.jpg,airplane,A large airplane,True,0.9871
+617,00772.jpg,tenniscourt,The tennis court is above the tiny vehicle at the bottom,True,0.9378
+618,02957.jpg,bridge,The black huge bridge,True,0.9122
+619,22551.jpg,baseballfield,The baseball field on the upper left,True,0.9652
+620,06739.jpg,vehicle,The tiny vehicle,True,0.6678
+621,04626.jpg,basketballcourt,The basketball court is on the left of the basketball court on the right,True,0.0
+622,14790.jpg,vehicle,The vehicle in the middle,True,0.9562
+623,06860.jpg,basketballcourt,The basketball court is on the lower left of the baseball field in the middle,True,0.7871
+624,01041.jpg,bridge,The bridge is on the left of the gray slender train station in the middle,True,0.0
+625,02753.jpg,basketballcourt,The basketball court in the middle,True,0.796
+626,15174.jpg,ship,A ship on the left,True,0.0
+627,10991.jpg,vehicle,A vehicle at the bottom,True,0.1131
+628,08736.jpg,vehicle,A vehicle at the bottom,True,0.0
+629,18566.jpg,basketballcourt,The basketball court is on the lower left of the basketball court on the upper right,True,0.8497
+630,20149.jpg,windmill,The windmill is above the windmill at the bottom,True,0.4719
+631,11034.jpg,baseballfield,A baseball field on the top,True,0.0
+632,15424.jpg,overpass,The overpass is below the vehicle on the top,True,0.0
+633,12926.jpg,groundtrackfield,A ground track field is below the vehicle on the upper right,True,0.9716
+634,02961.jpg,bridge,A small slender bridge in the middle,True,0.6368
+635,09731.jpg,Expressway-Service-area,A expressway service area is on the lower right of the bridge in the middle,True,0.0
+636,23097.jpg,bridge,A orange and gray bridge in the middle,True,0.6519
+637,14669.jpg,vehicle,A vehicle in the middle,True,0.9061
+638,04984.jpg,airplane,A airplane on the left,True,0.9123
+639,06568.jpg,bridge,The gray bridge,True,0.0
+640,01206.jpg,storagetank,The storage tank on the upper right,True,0.9419
+641,18090.jpg,groundtrackfield,A ground track field on the left,True,0.6944
+642,11026.jpg,Expressway-toll-station,The large expressway toll station,True,0.9034
+643,00059.jpg,baseballfield,The baseball field on the top,True,0.7251
+644,13145.jpg,basketballcourt,The basketball court in the middle,True,0.8076
+645,20683.jpg,basketballcourt,A basketball court is a little bigger than the basketball court on the lower right,True,0.0
+646,13656.jpg,vehicle,A vehicle is above the gray overpass,True,0.6249
+647,17541.jpg,bridge,The bridge in the middle,True,0.1251
+648,18345.jpg,bridge,The small gray and black bridge in the middle,True,0.8463
+649,18902.jpg,groundtrackfield,The ground track field is similar in size to the ground track field on the upper right,True,0.6133
+650,18779.jpg,dam,A gray long dam in the middle,True,0.6004
+651,17135.jpg,vehicle,A vehicle on the top,True,0.7693
+652,05133.jpg,groundtrackfield,The ground track field is on the upper left of the large baseball field,True,0.6085
+653,09237.jpg,tenniscourt,A tennis court on the upper left,True,0.9316
+654,10906.jpg,golffield,A green golf field,True,0.6662
+655,01810.jpg,vehicle,A vehicle on the upper left,True,0.8609
+656,16959.jpg,bridge,The slender orange and gray bridge on the left,True,0.5617
+657,08359.jpg,airport,A small slender airport in the middle,True,0.9557
+658,15891.jpg,overpass,A slender gray overpass in the middle,True,0.5725
+659,07946.jpg,windmill,A windmill on the right,True,0.246
+660,21759.jpg,baseballfield,A baseball field is on the lower right of the small basketball court on the lower left,True,0.9376
+661,03188.jpg,windmill,The windmill on the lower left,True,0.3943
+662,18349.jpg,vehicle,A vehicle is much bigger than the vehicle on the left,True,0.0
+663,23110.jpg,trainstation,The gray train station in the middle,True,0.9704
+664,07667.jpg,harbor,A harbor is above the gray and black ship,True,0.2265
+665,12794.jpg,overpass,The overpass is on the upper right of the blue expressway toll station,True,0.5392
+666,07856.jpg,groundtrackfield,The large oval green and yellow ground track field,True,0.9412
+667,10313.jpg,overpass,The slender gray large overpass,True,0.7123
+668,08281.jpg,vehicle,The vehicle on the right,True,0.0
+669,10147.jpg,vehicle,The vehicle at the bottom,True,0.0
+670,17759.jpg,chimney,The chimney on the right,True,0.1494
+671,07596.jpg,airplane,The airplane at the bottom,True,0.8655
+672,14091.jpg,windmill,A windmill on the lower left,True,0.4023
+673,03251.jpg,airport,A gray airport,True,0.7426
+674,05020.jpg,baseballfield,The baseball field is on the lower right of the large basketball court,True,0.8966
+675,10639.jpg,vehicle,The vehicle on the upper right,True,0.5288
+676,16974.jpg,windmill,The windmill on the top,True,0.3476
+677,09588.jpg,airplane,A airplane is a little bigger than the airplane on the left,True,0.0
+678,17309.jpg,vehicle,The vehicle is below the vehicle on the upper right,True,0.0
+679,19131.jpg,bridge,A bridge in the middle,True,0.0
+680,23155.jpg,storagetank,A storage tank is on the upper right of the storage tank in the middle,True,0.0
+681,04517.jpg,tenniscourt,The tennis court on the left,True,0.9583
+682,15649.jpg,ship,The ship is much smaller than the bridge at the bottom,True,0.0
+683,14425.jpg,windmill,A windmill on the upper left,True,0.2431
+684,07681.jpg,airplane,The airplane is on the right of the gray and black vehicle,True,0.9084
+685,10234.jpg,storagetank,The storage tank is on the upper left of the white and gray vehicle,True,0.9523
+686,13902.jpg,Expressway-Service-area,A expressway service area in the middle,True,0.0412
+687,21374.jpg,tenniscourt,A tennis court in the middle,True,0.3085
+688,00010.jpg,dam,The long large dam,True,0.404
+689,07751.jpg,groundtrackfield,A ground track field is below the large baseball field in the middle,True,0.5223
+690,07352.jpg,dam,The large dam,True,0.4392
+691,05442.jpg,vehicle,The large vehicle,True,0.8814
+692,10868.jpg,Expressway-Service-area,A expressway service area is below the vehicle on the upper right,True,0.8492
+693,20134.jpg,golffield,A golf field on the top,True,0.9389
+694,14780.jpg,groundtrackfield,A ground track field on the right,True,0.4552
+695,16711.jpg,bridge,The slender bridge on the top,True,0.0523
+696,08167.jpg,golffield,The large green long golf field,True,0.8912
+697,11710.jpg,overpass,The overpass is above the small vehicle,True,0.7281
+698,11190.jpg,vehicle,The white vehicle,True,0.3522
+699,17269.jpg,overpass,A gray overpass on the lower left,True,0.2314
+700,05522.jpg,stadium,A gray stadium,True,0.9642
+701,12919.jpg,golffield,A golf field is on the left of the stadium on the top,True,0.8563
+702,11931.jpg,overpass,The overpass in the middle,True,0.0
+703,20338.jpg,groundtrackfield,The ground track field is on the right of the small basketball court,True,0.8861
+704,23129.jpg,vehicle,The tiny vehicle,True,0.5658
+705,18763.jpg,vehicle,The black and black vehicle,True,0.0
+706,04408.jpg,golffield,The green golf field in the middle,True,0.3296
+707,16804.jpg,golffield,A small gray golf field,True,0.2908
+708,02174.jpg,overpass,A overpass is below the red vehicle,True,0.0
+709,07260.jpg,groundtrackfield,The ground track field is in the gray stadium,True,0.8392
+710,13029.jpg,airplane,The airplane is on the lower left of the airplane on the lower right,True,0.8874
+711,16933.jpg,groundtrackfield,A ground track field on the right,True,0.5745
+712,16142.jpg,windmill,A windmill in the middle,True,0.2918
+713,15754.jpg,ship,The ship on the left,True,0.9202
+714,08502.jpg,stadium,The large stadium in the middle,True,0.9594
+715,02403.jpg,groundtrackfield,The ground track field is in the huge stadium in the middle,True,0.8695
+716,20995.jpg,windmill,A windmill on the lower left,True,0.5841
+717,19172.jpg,tenniscourt,A tennis court on the left,True,0.9236
+718,06057.jpg,tenniscourt,The tennis court on the upper left,True,0.9233
+719,17180.jpg,baseballfield,A baseball field is on the lower left of the baseball field in the middle,True,0.8782
+720,07879.jpg,golffield,The gray golf field,True,0.5066
+721,20683.jpg,basketballcourt,A basketball court on the lower right,True,0.0
+722,05179.jpg,tenniscourt,The tennis court is above the orange baseball field,True,0.0
+723,03845.jpg,golffield,A large green golf field,True,0.9166
+724,00691.jpg,groundtrackfield,A oval ground track field,True,0.6587
+725,01239.jpg,vehicle,The white and gray vehicle on the right,True,0.0
+726,11966.jpg,dam,A cyan and gray dam,True,0.7717
+727,15557.jpg,bridge,A gray bridge,True,0.0
+728,21796.jpg,airport,A gray airport,True,0.1885
+729,19632.jpg,basketballcourt,A basketball court is on the lower left of the small blue and gray train station,True,0.0
+730,01892.jpg,airport,The airport is below the large green and yellow golf field,True,0.0622
+731,11463.jpg,vehicle,The vehicle at the bottom,True,0.7974
+732,10501.jpg,Expressway-toll-station,The expressway toll station is on the lower right of the vehicle on the left,True,0.185
+733,22763.jpg,ship,The ship in the middle,True,0.8109
+734,16048.jpg,windmill,A windmill on the left,True,0.0
+735,14624.jpg,Expressway-Service-area,A expressway service area is on the left of the tiny expressway service area,True,0.6743
+736,05057.jpg,windmill,A windmill on the upper right,True,0.346
+737,18309.jpg,golffield,A large golf field on the left,True,0.8137
+738,17744.jpg,bridge,The bridge is much smaller than the tiny orange ground track field,True,0.0
+739,09693.jpg,storagetank,A storage tank on the upper left,True,0.9337
+740,12490.jpg,vehicle,The vehicle on the lower right,True,0.4696
+741,10098.jpg,vehicle,A vehicle is on the upper left of the small blue and gray chimney in the middle,True,0.5707
+742,06274.jpg,vehicle,The vehicle is driving on the slender overpass in the middle,True,0.8745
+743,03848.jpg,golffield,The golf field on the top,True,0.9275
+744,16736.jpg,overpass,A large overpass,True,0.9057
+745,17553.jpg,vehicle,The white and gray vehicle,True,0.0
+746,00178.jpg,stadium,The large stadium,True,0.9718
+747,22931.jpg,vehicle,The vehicle is on the lower left of the vehicle in the middle,True,0.8908
+748,22103.jpg,bridge,A gray bridge,True,0.8597
+749,19691.jpg,airport,A large airport in the middle,True,0.8312
+750,02715.jpg,ship,A green huge ship,True,0.9849
+751,19928.jpg,overpass,A overpass is on the lower right of the tiny gray expressway toll station,True,0.0
+752,10748.jpg,vehicle,The vehicle on the left,True,0.0
+753,05641.jpg,vehicle,The vehicle is on the upper left of the red vehicle,True,0.5217
+754,04554.jpg,storagetank,A storage tank in the middle,True,0.9132
+755,20620.jpg,bridge,A bridge on the top,True,0.1017
+756,17740.jpg,chimney,A chimney in the middle,True,0.9052
+757,13080.jpg,vehicle,A vehicle is above the large green ground track field in the middle,True,0.0
+758,11705.jpg,stadium,A stadium is on the lower right of the ground track field on the upper left,True,0.9413
+759,01337.jpg,baseballfield,The baseball field on the right,True,0.2357
+760,14151.jpg,airport,The large airport,True,0.8728
+761,06421.jpg,Expressway-toll-station,A blue expressway toll station,True,0.0526
+762,21773.jpg,vehicle,The vehicle is above the black and black vehicle,True,0.0
+763,03124.jpg,stadium,A stadium has the ground track field in the middle,True,0.5121
+764,11473.jpg,baseballfield,The baseball field on the upper left,True,0.8879
+765,03425.jpg,vehicle,The vehicle in the middle,True,0.8073
+766,20539.jpg,baseballfield,The baseball field on the lower left,True,0.4912
+767,11705.jpg,groundtrackfield,The ground track field is on the upper left of the white and gray stadium,True,0.9261
+768,17066.jpg,bridge,A bridge is a little bigger than the orange and red ground track field,True,0.0
+769,13456.jpg,storagetank,A storage tank is on the left of the storage tank on the right,True,0.0
+770,14191.jpg,Expressway-toll-station,The expressway toll station is on the right of the small red and gray vehicle,True,0.9226
+771,15159.jpg,vehicle,A vehicle is on the right of the large slender expressway toll station,True,0.0
+772,08012.jpg,harbor,A harbor on the upper right,True,0.2194
+773,22906.jpg,basketballcourt,The basketball court is on the left of the basketball court in the middle,True,0.1454
+774,11201.jpg,overpass,The small slender overpass in the middle,True,0.6428
+775,15592.jpg,groundtrackfield,A red ground track field,True,0.8746
+776,20904.jpg,baseballfield,The baseball field in the middle,True,0.9679
+777,18339.jpg,vehicle,The vehicle on the right,True,0.8194
+778,22919.jpg,chimney,A chimney on the right,True,0.593
+779,12754.jpg,Expressway-Service-area,The expressway service area at the bottom,True,0.9395
+780,10795.jpg,Expressway-Service-area,The expressway service area is on the left of the overpass on the lower right,True,0.9231
+781,21308.jpg,trainstation,The large train station,True,0.2064
+782,23253.jpg,tenniscourt,A tennis court is on the upper right of the baseball field at the bottom,True,0.7254
+783,11255.jpg,vehicle,The vehicle on the right,True,0.6383
+784,23054.jpg,Expressway-Service-area,The expressway service area in the middle,True,0.7343
+785,04108.jpg,ship,The yellow ship,True,0.9674
+786,18958.jpg,vehicle,A small vehicle on the top,True,0.0
+787,22135.jpg,groundtrackfield,The green ground track field in the middle,True,0.9522
+788,11958.jpg,vehicle,The vehicle on the lower left,True,0.6278
+789,11342.jpg,chimney,The chimney in the middle,True,0.9033
+790,06680.jpg,storagetank,A small storage tank,True,0.0
+791,19180.jpg,baseballfield,A baseball field on the lower left,True,0.1159
+792,06361.jpg,chimney,The gray large chimney,True,0.9166
+793,21543.jpg,vehicle,A vehicle on the right,True,0.0
+794,16274.jpg,overpass,The overpass is on the upper right of the tiny vehicle,True,0.0263
+795,07125.jpg,chimney,The frustum of a cone chimney on the left,True,0.9203
+796,19917.jpg,harbor,A harbor on the right,True,0.7396
+797,13172.jpg,golffield,A golf field is on the right of the small oval ground track field,True,0.8722
+798,12208.jpg,groundtrackfield,A large ground track field in the middle,True,0.9732
+799,15980.jpg,windmill,The windmill on the left,True,0.379
+800,06151.jpg,overpass,The overpass is on the left of the vehicle on the right,True,0.3966
+801,07074.jpg,chimney,A chimney in the middle,True,0.9047
+802,11132.jpg,golffield,A large golf field,True,0.9372
+803,02002.jpg,ship,A ship is on the right of the ship on the left,True,0.0
+804,18201.jpg,airplane,The airplane at the bottom,True,0.6471
+805,07311.jpg,vehicle,A vehicle in the middle,True,0.0
+806,06046.jpg,vehicle,The vehicle is on the lower left of the large airplane in the middle,True,0.0
+807,07000.jpg,chimney,A chimney at the bottom,True,0.9222
+808,08520.jpg,vehicle,The vehicle is on the lower left of the red vehicle,True,0.7909
+809,08084.jpg,windmill,The windmill on the lower left,True,0.7254
+810,22940.jpg,baseballfield,A baseball field in the middle,True,0.9321
+811,13685.jpg,baseballfield,A baseball field on the top,True,0.8601
+812,02073.jpg,airplane,The airplane on the lower left,True,0.8572
+813,03938.jpg,trainstation,The train station is above the oval ground track field,True,0.6513
+814,05971.jpg,windmill,The windmill on the lower left,True,0.7591
+815,09669.jpg,airport,A airport is on the upper right of the yellow and orange oval ground track field,True,0.774
+816,17702.jpg,storagetank,The small storage tank,True,0.0
+817,03974.jpg,Expressway-toll-station,The expressway toll station is on the lower right of the tiny vehicle,True,0.0
+818,18047.jpg,baseballfield,A green and orange small baseball field,True,0.8585
+819,05525.jpg,golffield,A large green golf field,True,0.8853
+820,01672.jpg,trainstation,The gray slender train station in the middle,True,0.5321
+821,10520.jpg,Expressway-Service-area,The expressway service area on the upper left,True,0.4152
+822,10294.jpg,basketballcourt,The basketball court in the middle,True,0.9674
+823,08374.jpg,vehicle,A red vehicle,True,0.8904
+824,13737.jpg,vehicle,The vehicle on the right,True,0.7058
+825,11727.jpg,chimney,The chimney on the top,True,0.8913
+826,10531.jpg,vehicle,The blue and black vehicle,True,0.7325
+827,01635.jpg,Expressway-Service-area,A expressway service area is below the expressway service area on the top,True,0.8792
+828,05351.jpg,Expressway-toll-station,The expressway toll station is on the upper right of the blue and gray vehicle on the lower left,True,0.5261
+829,21356.jpg,vehicle,A vehicle on the right,True,0.6546
+830,10633.jpg,airplane,A airplane on the top,True,0.9413
+831,09838.jpg,vehicle,The vehicle on the lower right,True,0.7818
+832,23215.jpg,overpass,A small green and gray overpass in the middle,True,0.8073
+833,19686.jpg,groundtrackfield,A ground track field is on the lower right of the baseball field on the upper left,True,0.0
+834,14879.jpg,overpass,The overpass has the expressway service area at the bottom,True,0.3121
+835,17738.jpg,baseballfield,A baseball field on the upper right,True,0.8059
+836,00568.jpg,groundtrackfield,A ground track field is on the left of the brown small baseball field,True,0.9836
+837,22009.jpg,vehicle,A vehicle on the right,True,0.6707
+838,22652.jpg,bridge,The bridge is below the small bridge,True,0.2731
+839,19538.jpg,Expressway-Service-area,A expressway service area is below the expressway service area on the upper left,True,0.0984
+840,14626.jpg,overpass,A tiny overpass,True,0.4518
+841,09617.jpg,tenniscourt,A tennis court at the bottom,True,0.0
+842,11999.jpg,harbor,The harbor on the upper left,True,0.1628
+843,00182.jpg,baseballfield,The baseball field on the top,True,0.9483
+844,08945.jpg,vehicle,A blue vehicle,True,0.3055
+845,07638.jpg,airplane,A airplane on the lower left,True,0.8127
+846,19238.jpg,vehicle,The vehicle on the left,True,0.675
+847,09853.jpg,Expressway-toll-station,A slender expressway toll station,True,0.3329
+848,21925.jpg,bridge,A bridge is on the upper right of the bridge on the left,True,0.0
+849,22913.jpg,windmill,The windmill on the lower right,True,0.3591
+850,21457.jpg,basketballcourt,A basketball court in the middle,True,0.9059
+851,10596.jpg,ship,The slender large ship,True,0.8106
+852,13654.jpg,groundtrackfield,A tiny green ground track field in the middle,True,0.4568
+853,19094.jpg,Expressway-toll-station,A expressway toll station on the upper left,True,0.3071
+854,18734.jpg,tenniscourt,The tennis court is on the upper left of the vehicle on the left,True,0.812
+855,13836.jpg,vehicle,The vehicle is on the left of the frustum of a cone small chimney in the middle,True,0.0
+856,15344.jpg,windmill,A windmill on the right,True,0.8567
+857,05693.jpg,harbor,A harbor is a little bigger than the harbor on the left,True,0.2323
+858,12315.jpg,windmill,The windmill on the lower left,True,0.6613
+859,05653.jpg,tenniscourt,A tiny tennis court on the upper right,True,0.0
+860,07021.jpg,windmill,The windmill on the left,True,0.2078
+861,11018.jpg,bridge,A tiny bridge on the upper right,True,0.0
+862,00806.jpg,baseballfield,The baseball field on the upper right,True,0.9729
+863,09818.jpg,windmill,The large windmill,True,0.0
+864,08520.jpg,basketballcourt,A basketball court in the middle,True,0.3493
+865,17100.jpg,stadium,A small stadium,True,0.0
+866,17347.jpg,vehicle,A gray tiny vehicle,True,0.0
+867,20437.jpg,overpass,The overpass at the bottom,True,0.0
+868,10199.jpg,bridge,The bridge is on the upper left of the white and gray vehicle,True,0.8421
+869,18463.jpg,windmill,The windmill on the top,True,0.5458
+870,21550.jpg,stadium,A gray stadium in the middle,True,0.8055
+871,11748.jpg,vehicle,A vehicle on the right,True,0.8706
+872,03267.jpg,dam,The gray and black dam,True,0.909
+873,15844.jpg,Expressway-Service-area,A expressway service area on the lower left,True,0.0823
+874,00763.jpg,bridge,A slender small bridge in the middle,True,0.0
+875,23255.jpg,ship,The ship is much smaller than the ship on the upper left,True,0.0
+876,09987.jpg,vehicle,A small vehicle,True,0.7828
+877,15071.jpg,groundtrackfield,The ground track field is on the lower left of the bridge at the bottom,True,0.5312
+878,14317.jpg,tenniscourt,A tennis court is below the tennis court on the right,True,0.9376
+879,16918.jpg,basketballcourt,The basketball court is on the upper left of the green ground track field,True,0.4507
+880,00770.jpg,tenniscourt,The tennis court is on the lower right of the tennis court on the top,True,0.0
+881,02150.jpg,ship,A large ship,True,0.9589
+882,16380.jpg,baseballfield,A baseball field on the upper left,True,0.8243
+883,10855.jpg,chimney,A gray large chimney,True,0.9515
+884,03498.jpg,airplane,The airplane on the left,True,0.0
+885,22282.jpg,bridge,A bridge on the right,True,0.7729
+886,11593.jpg,tenniscourt,The tennis court on the right,True,0.0859
+887,04722.jpg,windmill,The windmill in the middle,True,0.5512
+888,06705.jpg,vehicle,The vehicle is similar in size to the vehicle on the upper right,True,0.0
+889,08299.jpg,groundtrackfield,A ground track field is in the stadium in the middle,True,0.8278
+890,05482.jpg,vehicle,A vehicle is on the left of the blue expressway toll station,True,0.0
+891,11426.jpg,basketballcourt,A basketball court is on the lower left of the large baseball field on the upper right,True,0.9596
+892,08287.jpg,vehicle,A vehicle on the upper right,True,0.7507
+893,08543.jpg,tenniscourt,The tennis court in the middle,True,0.911
+894,19393.jpg,groundtrackfield,A ground track field at the bottom,True,0.6427
+895,22626.jpg,ship,A large ship,True,0.9612
+896,07146.jpg,tenniscourt,A tennis court on the right,True,0.809
+897,19182.jpg,vehicle,A vehicle on the left,True,0.7902
+898,21338.jpg,stadium,A small stadium in the middle,True,0.8939
+899,10679.jpg,baseballfield,The baseball field on the top,True,0.9315
+900,06493.jpg,storagetank,A small gray storage tank in the middle,True,0.1895
+901,21408.jpg,baseballfield,A baseball field on the left,True,0.9407
+902,02088.jpg,baseballfield,A large baseball field,True,0.624
+903,11839.jpg,vehicle,The white and gray vehicle,True,0.0
+904,00562.jpg,airplane,A airplane is similar in size to the airplane in the upper left,True,0.8628
+905,19136.jpg,vehicle,The vehicle on the top,True,0.7376
+906,01389.jpg,Expressway-Service-area,The expressway service area in the middle,True,0.0219
+907,08878.jpg,ship,A ship at the bottom,True,0.8992
+908,05777.jpg,Expressway-Service-area,The huge expressway service area,True,0.6555
+909,16571.jpg,windmill,The windmill on the right,True,0.5853
+910,01780.jpg,windmill,The small windmill,True,0.3487
+911,19991.jpg,overpass,The overpass in the middle,True,0.4998
+912,16591.jpg,chimney,The chimney on the left,True,0.8635
+913,01089.jpg,groundtrackfield,The ground track field in the middle,True,0.897
+914,19249.jpg,baseballfield,A baseball field at the bottom,True,0.9554
+915,00861.jpg,trainstation,A slender large train station in the middle,True,0.1339
+916,05186.jpg,ship,A small ship,True,0.6869
+917,21534.jpg,windmill,A windmill is a little bigger than the windmill on the upper left,True,0.0
+918,00587.jpg,Expressway-toll-station,A expressway toll station is on the left of the vehicle on the right,True,0.928
+919,15823.jpg,vehicle,The vehicle at the bottom,True,0.0
+920,03965.jpg,overpass,The overpass is on the upper right of the large overpass,True,0.8795
+921,06133.jpg,baseballfield,A baseball field in the middle,True,0.4248
+922,03221.jpg,golffield,The golf field in the middle,True,0.9822
+923,11938.jpg,windmill,The windmill at the bottom,True,0.5688
+924,17116.jpg,baseballfield,A baseball field on the right,True,0.9071
+925,02936.jpg,bridge,A gray bridge,True,0.9618
+926,14305.jpg,airport,The green and yellow airport in the middle,True,0.9625
+927,05609.jpg,harbor,The harbor at the bottom,True,0.3523
+928,17838.jpg,harbor,The harbor at the bottom,True,0.0399
+929,06609.jpg,ship,A gray and black small ship,True,0.8298
+930,19588.jpg,chimney,The chimney at the bottom,True,0.9022
+931,09338.jpg,vehicle,A vehicle on the upper left,True,0.7484
+932,04361.jpg,groundtrackfield,The huge ground track field,True,0.9823
+933,15412.jpg,groundtrackfield,A yellow and orange ground track field on the left,True,0.9694
+934,15449.jpg,windmill,The windmill on the right,True,0.4373
+935,19921.jpg,vehicle,A red vehicle,True,0.7328
+936,21020.jpg,Expressway-Service-area,A long large expressway service area,True,0.6401
+937,04253.jpg,baseballfield,A baseball field on the upper right,True,0.9686
+938,07885.jpg,vehicle,A gray vehicle,True,0.6967
+939,14748.jpg,overpass,The overpass is on the upper left of the tiny expressway toll station,True,0.1666
+940,00735.jpg,vehicle,The vehicle on the upper right,True,0.0
+941,07901.jpg,overpass,A overpass is on the upper right of the white and gray expressway toll station,True,0.0
+942,23266.jpg,chimney,A small chimney,True,0.1507
+943,09498.jpg,vehicle,The vehicle is on the lower left of the large airplane in the middle,True,0.0
+944,10023.jpg,bridge,A bridge is on the upper right of the small overpass,True,0.8534
+945,18234.jpg,tenniscourt,A tennis court on the lower left,True,0.7263
+946,05161.jpg,windmill,The small windmill,True,0.0
+947,01963.jpg,airplane,The large airplane,True,0.9174
+948,15073.jpg,harbor,A harbor is a little smaller than the baseball field in the middle,True,0.0
+949,17608.jpg,storagetank,The storage tank is on the upper right of the vehicle on the left,True,0.9213
+950,15985.jpg,baseballfield,The baseball field on the left,True,0.965
+951,06250.jpg,windmill,A windmill on the left,True,0.3138
+952,02596.jpg,ship,The ship is on the left of the ship on the top,True,0.791
+953,19743.jpg,overpass,A overpass in the middle,True,0.6102
+954,07691.jpg,baseballfield,A baseball field is on the left of the baseball field on the right,True,0.943
+955,21827.jpg,overpass,The large slender overpass in the middle,True,0.2691
+956,17455.jpg,vehicle,The vehicle is on the left of the large baseball field,True,0.5839
+957,15258.jpg,baseballfield,The baseball field at the bottom,True,0.8506
+958,20664.jpg,chimney,The chimney on the right,True,0.0206
+959,20377.jpg,baseballfield,The baseball field is on the upper left of the green and gray baseball field,True,0.1326
+960,14352.jpg,bridge,A bridge is much bigger than the bridge on the top,True,0.0
+961,20033.jpg,Expressway-toll-station,A cyan and gray expressway toll station,True,0.0
+962,01107.jpg,airport,The long large airport,True,0.9079
+963,08773.jpg,tenniscourt,The tennis court is above the tennis court on the left,True,0.8944
+964,13509.jpg,stadium,The small stadium on the right,True,0.8515
+965,16863.jpg,vehicle,A vehicle at the bottom,True,0.8118
+966,09375.jpg,windmill,A windmill on the upper right,True,0.1939
+967,01789.jpg,vehicle,A vehicle on the upper right,True,0.7842
+968,16512.jpg,golffield,A green and black golf field in the middle,True,0.9676
+969,08634.jpg,windmill,The small windmill,True,0.4313
+970,00400.jpg,Expressway-toll-station,A large expressway toll station in the middle,True,0.5766
+971,21793.jpg,baseballfield,The baseball field at the bottom,True,0.9547
+972,21109.jpg,golffield,The golf field on the lower left,True,0.8613
+973,12342.jpg,vehicle,A vehicle is much bigger than the vehicle on the right,True,0.913
+974,02697.jpg,windmill,A windmill is a little bigger than the windmill at the bottom,True,0.4246
+975,10958.jpg,baseballfield,A baseball field at the bottom,True,0.9442
+976,09188.jpg,airplane,The orange and gray large airplane,True,0.9576
+977,16217.jpg,vehicle,The blue vehicle,True,0.6793
+978,22906.jpg,basketballcourt,A basketball court in the middle,True,0.1578
+979,21270.jpg,vehicle,A vehicle on the right,True,0.7143
+980,11531.jpg,baseballfield,The large baseball field,True,0.0
+981,18066.jpg,vehicle,A vehicle is similar in size to the vehicle on the lower right,True,0.0
+982,03975.jpg,vehicle,The vehicle is a little bigger than the vehicle on the left,True,0.6949
+983,11006.jpg,vehicle,A vehicle in the middle,True,0.6568
+984,04567.jpg,airplane,The airplane on the upper right,True,0.8535
+985,18702.jpg,vehicle,The vehicle at the bottom,True,0.7802
+986,13194.jpg,bridge,The bridge in the middle,True,0.3772
+987,16576.jpg,baseballfield,A baseball field is above the oval ground track field at the bottom,True,0.9847
+988,06962.jpg,airport,The large slender airport,True,0.6283
+989,15653.jpg,baseballfield,The baseball field is on the upper left of the gray tiny stadium,True,0.0
+990,20729.jpg,baseballfield,A baseball field is on the lower right of the baseball field on the left,True,0.0
+991,13654.jpg,overpass,A overpass is much bigger than the overpass on the left,True,0.0206
+992,19815.jpg,bridge,A bridge is a little bigger than the bridge in the middle,True,0.0
+993,12175.jpg,ship,The ship on the upper right,True,0.6669
+994,11709.jpg,ship,The tiny ship,True,0.8523
+995,11009.jpg,storagetank,A storage tank in the middle,True,0.9357
+996,21197.jpg,windmill,The windmill on the top,True,0.3675
+997,18629.jpg,vehicle,The vehicle is a little bigger than the orange vehicle,True,0.0
+998,15082.jpg,stadium,A stadium has the oval red ground track field,True,0.8215
+999,06924.jpg,tenniscourt,The tennis court on the left,True,0.6197
