@@ -22,8 +22,23 @@ adapter/     adapter_config.json, README.md  konfigurasi adapter LoRA (bobot tid
 2. Jalankan `serving/start_model.bat`. Skrip menanyakan API key (tidak disimpan di berkas) dan membuka Tailscale Funnel.
 3. Isi `VLLM_BASE_URL`, `VLLM_API_KEY`, `VLLM_LORA_NAME` di `.env` server web (lihat `web/.env.example`).
 
+## Unduh adapter (bobot LoRA)
+Bobot adapter (`adapter_model.safetensors`, sekitar 262 MB) ada di **GitHub Releases**, bukan di folder repo.
+
+1. Buka tab **Releases** repo ini, unduh `adapter_model.safetensors` dari rilis `v1.0`:
+   `https://github.com/shevlham/satvision-visual-grounding/releases/tag/v1.0`
+2. Taruh di `model/adapter/`, di samping `adapter_config.json`, sehingga strukturnya:
+
+```
+model/adapter/
+  adapter_config.json
+  adapter_model.safetensors
+```
+
+Berkas ini diabaikan oleh `.gitignore` (`*.safetensors`), jadi tidak akan ikut ter-commit.
+
 ## Yang belum ada di repo ini
 - Notebook Gemma 4 12B zero-shot (belum tersedia saat repo disusun).
-- `eval_local.py` dan notebook Qwen3-VL versi asli utuh (yang ada hanya ringkasan, berkas bertanda `_EXCERPT`).
-- Bobot adapter `adapter_model.safetensors` (sekitar 262 MB, melebihi batas 100 MB GitHub). Simpan lewat GitHub Releases, Git LFS, atau Hugging Face.
+- `eval_local.py` dan notebook Qwen3-VL versi asli utuh (yangV ada hanya ringkasan, berkas bertanda `_EXCERPT`).
+- Bobot adapter ada di GitHub Releases (lihat bagian di atas), tidak di folder repo.
 - Perintah konversi ke GGUF.

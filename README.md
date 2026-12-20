@@ -8,6 +8,14 @@ lalu model menandai objek itu pada citra satelit dengan *bounding box*. Repo ini
 | [`web/`](web/) | Aplikasi web **SatVision GIS**: FastAPI + MySQL + Cloudinary (backend), React + Vite + MapLibre (frontend), Docker Compose, Caddy, dan skrip deploy Azure |
 | [`model/`](model/) | Notebook fine-tuning QLoRA Gemma 4 12B (Kaggle), skrip evaluasi, skrip menjalankan model di laptop, dan hasil eksperimen |
 
+## Demo online
+
+**https://satvision-sheva.southeastasia.cloudapp.azure.com/**
+
+Login memakai akun Google. Deteksi hanya berjalan ketika laptop yang menjalankan model sedang menyala dan tersambung internet
+(model dilayani dari laptop lewat Tailscale Funnel), jadi bila deteksi gagal, kemungkinan model sedang mati. Halaman lain
+(riwayat, peringkat, performa) tetap bisa dibuka.
+
 ## Hasil singkat (1.000 sampel acak dari 7.500 data uji DIOR-RSVG, seed 42)
 
 | Konfigurasi | Acc@0.5 | Acc@0.7 | Acc@0.9 | mIoU | cumIoU |
