@@ -1,0 +1,104 @@
+services:
+  db:
+    image: mysql:8.4
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-satvision}
+      MYSQL_USER: ${MYSQL_USER:-satvision}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-satvision}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: mysql+pymysql://${MYSQL_USER:-satvision}:${MYSQL_PASSWORD:-satvision}@db:3306/${MYSQL_DATABASE:-satvision}?charset=utf8mb4
+      LOCAL_UPLOAD_DIR: /data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - uploads:/data/uploads
+      - ./seed-images:/srv/seed/images   # gambar untuk seeder (boleh diisi manual)
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - api
+    ports:
+      - "${HTTP_BIND:-0.0.0.0}:${HTTP_PORT:-8080}:80"
+    restart: unless-stopped
+
+  # ---- Model asli (butuh GPU NVIDIA): docker compose --profile gpu up -d --build
+  vllm:
+    profiles: ["gpu"]
+    image: ${VLLM_IMAGE:-vllm/vllm-openai:gemma4-unified}
+    command:
+      - --model
+      - ${VLLM_MODEL:-google/gemma-4-12B-it}
+      - --served-model-name
+      - ${VLLM_MODEL:-google/gemma-4-12B-it}
+      - --max-model-len
+      - "${VLLM_MAX_MODEL_LEN:-16384}"
+      - --gpu-memory-utilization
+      - "0.90"
+      - --limit-mm-per-prompt
+      - '{"image": 2}'
+      # Adapter LoRA hasil fine-tuning (DIOR-RSVG): ./adapters/adapter_gemma4_dior
+      - --enable-lora
+      - --lora-modules
+      - ${VLLM_LORA_NAME:-dior}=/adapters/adapter_gemma4_dior
+      - --max-lora-rank
+      - "16"
+      - --api-key
+      - ${VLLM_API_KEY:-internal}
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      HF_TOKEN: ${HF_TOKEN}
+    volumes:
+      - hf-cache:/root/.cache/huggingface
+      - ./adapters:/adapters:ro
+    ipc: host
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 900s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  # ---- Model palsu untuk uji UI tanpa GPU: docker compose --profile mock up -d --build
+  vllm-mock:
+    profiles: ["mock"]
+    build: ./backend
+    command: uvicorn tools.mock_vllm:app --host 0.0.0.0 --port 8000
+    restart: unless-stopped
+    networks:
+      default:
+        aliases:
+          - vllm
+
+volumes:
+  mysql-data:
+  uploads:
+  hf-cache:

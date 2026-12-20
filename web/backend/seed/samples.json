@@ -1,0 +1,722 @@
+[
+ {
+  "image": "02715.jpg",
+  "group": "best",
+  "category": "ship",
+  "text": "A green huge ship",
+  "pred_box": [
+   96.0,
+   85.0,
+   842.0,
+   900.0
+  ],
+  "gt_xyxy": [
+   67.0,
+   78.0,
+   720.0,
+   672.0
+  ],
+  "iou": 0.9938,
+  "raw": "```json\n[{\"box_2d\": [96, 85, 842, 900], \"label\": \"ship\"}]\n```"
+ },
+ {
+  "image": "01126.jpg",
+  "group": "best",
+  "category": "airport",
+  "text": "The huge airport in the middle",
+  "pred_box": [
+   72.0,
+   125.0,
+   576.0,
+   889.0
+  ],
+  "gt_xyxy": [
+   99.0,
+   58.0,
+   713.0,
+   460.0
+  ],
+  "iou": 0.9925,
+  "raw": "```json\n[{\"box_2d\": [72, 125, 576, 889], \"label\": \"airport\"}]\n```"
+ },
+ {
+  "image": "02957.jpg",
+  "group": "best",
+  "category": "bridge",
+  "text": "The black huge bridge",
+  "pred_box": [
+   1.0,
+   0.0,
+   1000.0,
+   922.0
+  ],
+  "gt_xyxy": [
+   1.0,
+   1.0,
+   732.0,
+   800.0
+  ],
+  "iou": 0.9908,
+  "raw": "```json\n[{\"box_2d\": [1, 0, 1000, 922], \"label\": \"bridge\"}]\n```"
+ },
+ {
+  "image": "22666.jpg",
+  "group": "best",
+  "category": "groundtrackfield",
+  "text": "The blue and green large ground track field in the middle",
+  "pred_box": [
+   104.0,
+   148.0,
+   869.0,
+   530.0
+  ],
+  "gt_xyxy": [
+   118.0,
+   84.0,
+   423.0,
+   693.0
+  ],
+  "iou": 0.9906,
+  "raw": "```json\n[{\"box_2d\": [104, 148, 869, 530], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "04082.jpg",
+  "group": "best",
+  "category": "ship",
+  "text": "The ship in the middle",
+  "pred_box": [
+   72.0,
+   288.0,
+   858.0,
+   680.0
+  ],
+  "gt_xyxy": [
+   231.0,
+   60.0,
+   543.0,
+   686.0
+  ],
+  "iou": 0.9905,
+  "raw": "```json\n[{\"box_2d\": [72, 288, 858, 680], \"label\": \"ship\"}]\n```"
+ },
+ {
+  "image": "08384.jpg",
+  "group": "best",
+  "category": "airplane",
+  "text": "A large airplane",
+  "pred_box": [
+   328.0,
+   422.0,
+   632.0,
+   732.0
+  ],
+  "gt_xyxy": [
+   337.0,
+   263.0,
+   585.0,
+   505.0
+  ],
+  "iou": 0.9903,
+  "raw": "```json\n[{\"box_2d\": [328, 422, 632, 732], \"label\": \"airplane\"}]\n```"
+ },
+ {
+  "image": "12208.jpg",
+  "group": "best",
+  "category": "groundtrackfield",
+  "text": "A large ground track field in the middle",
+  "pred_box": [
+   66.0,
+   449.0,
+   906.0,
+   832.0
+  ],
+  "gt_xyxy": [
+   360.0,
+   57.0,
+   666.0,
+   724.0
+  ],
+  "iou": 0.9887,
+  "raw": "```json\n[{\"box_2d\": [66, 449, 906, 832], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "04517.jpg",
+  "group": "best",
+  "category": "tenniscourt",
+  "text": "The tennis court on the left",
+  "pred_box": [
+   406.0,
+   96.0,
+   714.0,
+   239.0
+  ],
+  "gt_xyxy": [
+   78.0,
+   325.0,
+   191.0,
+   571.0
+  ],
+  "iou": 0.9862,
+  "raw": "```json\n[{\"box_2d\": [406, 96, 714, 239], \"label\": \"tenniscourt\"}]\n```"
+ },
+ {
+  "image": "22217.jpg",
+  "group": "worst",
+  "category": "Expressway-toll-station",
+  "text": "A expressway toll station is on the lower right of the green tiny ground track field",
+  "pred_box": [
+   742.0,
+   602.0,
+   782.0,
+   639.0
+  ],
+  "gt_xyxy": [
+   583.0,
+   638.0,
+   610.0,
+   665.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [742, 602, 782, 639], \"label\": \"Expressway-toll-station\"}]\n```"
+ },
+ {
+  "image": "12818.jpg",
+  "group": "worst",
+  "category": "bridge",
+  "text": "A bridge on the upper right",
+  "pred_box": [
+   112.0,
+   432.0,
+   148.0,
+   462.0
+  ],
+  "gt_xyxy": [
+   723.0,
+   233.0,
+   736.0,
+   255.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [112, 432, 148, 462], \"label\": \"bridge\"}]\n```"
+ },
+ {
+  "image": "08012.jpg",
+  "group": "worst",
+  "category": "harbor",
+  "text": "A harbor on the upper right",
+  "pred_box": [
+   10.0,
+   860.0,
+   72.0,
+   910.0
+  ],
+  "gt_xyxy": [
+   483.0,
+   156.0,
+   714.0,
+   251.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [10, 860, 72, 910], \"label\": \"harbor\"}]\n```"
+ },
+ {
+  "image": "05281.jpg",
+  "group": "worst",
+  "category": "chimney",
+  "text": "The chimney on the right",
+  "pred_box": [
+   612.0,
+   618.0,
+   912.0,
+   919.0
+  ],
+  "gt_xyxy": [
+   495.0,
+   150.0,
+   741.0,
+   399.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [612, 618, 912, 919], \"label\": \"chimney\"}]\n```"
+ },
+ {
+  "image": "10748.jpg",
+  "group": "worst",
+  "category": "vehicle",
+  "text": "The vehicle on the left",
+  "pred_box": [
+   19.0,
+   22.0,
+   56.0,
+   99.0
+  ],
+  "gt_xyxy": [
+   180.0,
+   417.0,
+   223.0,
+   440.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [19, 22, 56, 99], \"label\": \"vehicle\"}]\n```"
+ },
+ {
+  "image": "14876.jpg",
+  "group": "worst",
+  "category": "baseballfield",
+  "text": "The baseball field is on the upper left of the orange and red baseball field",
+  "pred_box": [
+   122.0,
+   392.0,
+   200.0,
+   450.0
+  ],
+  "gt_xyxy": [
+   356.0,
+   222.0,
+   375.0,
+   243.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [122, 392, 200, 450], \"label\": \"baseballfield\"}]\n```"
+ },
+ {
+  "image": "18734.jpg",
+  "group": "worst",
+  "category": "tenniscourt",
+  "text": "The tennis court is on the upper left of the vehicle on the left",
+  "pred_box": [
+   62.0,
+   159.0,
+   218.0,
+   232.0
+  ],
+  "gt_xyxy": [
+   55.0,
+   53.0,
+   113.0,
+   172.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [62, 159, 218, 232], \"label\": \"tenniscourt\"}]\n```"
+ },
+ {
+  "image": "04986.jpg",
+  "group": "worst",
+  "category": "overpass",
+  "text": "A overpass is below the green and gray slender airport in the middle",
+  "pred_box": [
+   492.0,
+   652.0,
+   542.0,
+   692.0
+  ],
+  "gt_xyxy": [
+   766.0,
+   767.0,
+   789.0,
+   787.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [492, 652, 542, 692], \"label\": \"overpass\"}]\n```"
+ },
+ {
+  "image": "01938.jpg",
+  "group": "random",
+  "category": "groundtrackfield",
+  "text": "The ground track field is in the gray stadium in the middle",
+  "pred_box": [
+   158.0,
+   220.0,
+   802.0,
+   578.0
+  ],
+  "gt_xyxy": [
+   183.0,
+   127.0,
+   466.0,
+   641.0
+  ],
+  "iou": 0.9612,
+  "raw": "```json\n[{\"box_2d\": [158, 220, 802, 578], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "11839.jpg",
+  "group": "random",
+  "category": "vehicle",
+  "text": "The white and gray vehicle",
+  "pred_box": [
+   382.0,
+   125.0,
+   450.0,
+   162.0
+  ],
+  "gt_xyxy": [
+   109.0,
+   303.0,
+   136.0,
+   367.0
+  ],
+  "iou": 0.5053,
+  "raw": "```json\n[{\"box_2d\": [382, 125, 450, 162], \"label\": \"vehicle\"}]\n```"
+ },
+ {
+  "image": "03857.jpg",
+  "group": "random",
+  "category": "basketballcourt",
+  "text": "The large basketball court",
+  "pred_box": [
+   308.0,
+   639.0,
+   730.0,
+   892.0
+  ],
+  "gt_xyxy": [
+   516.0,
+   267.0,
+   700.0,
+   566.0
+  ],
+  "iou": 0.8051,
+  "raw": "```json\n[{\"box_2d\": [308, 639, 730, 892], \"label\": \"basketballcourt\"}]\n```"
+ },
+ {
+  "image": "04023.jpg",
+  "group": "random",
+  "category": "dam",
+  "text": "The large dam",
+  "pred_box": [
+   299.0,
+   299.0,
+   832.0,
+   682.0
+  ],
+  "gt_xyxy": [
+   240.0,
+   246.0,
+   544.0,
+   674.0
+  ],
+  "iou": 0.9576,
+  "raw": "```json\n[{\"box_2d\": [299, 299, 832, 682], \"label\": \"dam\"}]\n```"
+ },
+ {
+  "image": "16933.jpg",
+  "group": "random",
+  "category": "groundtrackfield",
+  "text": "A ground track field on the right",
+  "pred_box": [
+   552.0,
+   619.0,
+   632.0,
+   822.0
+  ],
+  "gt_xyxy": [
+   504.0,
+   450.0,
+   619.0,
+   497.0
+  ],
+  "iou": 0.52,
+  "raw": "```json\n[{\"box_2d\": [552, 619, 632, 822], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "07959.jpg",
+  "group": "random",
+  "category": "airplane",
+  "text": "The airplane in the middle",
+  "pred_box": [
+   430.0,
+   552.0,
+   690.0,
+   780.0
+  ],
+  "gt_xyxy": [
+   434.0,
+   339.0,
+   619.0,
+   552.0
+  ],
+  "iou": 0.9123,
+  "raw": "```json\n[{\"box_2d\": [430, 552, 690, 780], \"label\": \"airplane\"}]\n```"
+ },
+ {
+  "image": "21571.jpg",
+  "group": "random",
+  "category": "bridge",
+  "text": "The long bridge",
+  "pred_box": [
+   480.0,
+   180.0,
+   620.0,
+   892.0
+  ],
+  "gt_xyxy": [
+   145.0,
+   385.0,
+   712.0,
+   495.0
+  ],
+  "iou": 0.9777,
+  "raw": "```json\n[{\"box_2d\": [480, 180, 620, 892], \"label\": \"bridge\"}]\n```"
+ },
+ {
+  "image": "03974.jpg",
+  "group": "random",
+  "category": "vehicle",
+  "text": "A vehicle is on the upper left of the blue expressway toll station",
+  "pred_box": [
+   242.0,
+   178.0,
+   268.0,
+   202.0
+  ],
+  "gt_xyxy": [
+   153.0,
+   204.0,
+   180.0,
+   225.0
+  ],
+  "iou": 0.102,
+  "raw": "```json\n[{\"box_2d\": [242, 178, 268, 202], \"label\": \"vehicle\"}]\n```"
+ },
+ {
+  "image": "06009.jpg",
+  "group": "random",
+  "category": "overpass",
+  "text": "The overpass is much bigger than the tiny expressway toll station on the upper left",
+  "pred_box": [
+   1.0,
+   309.0,
+   292.0,
+   519.0
+  ],
+  "gt_xyxy": [
+   267.0,
+   18.0,
+   307.0,
+   66.0
+  ],
+  "iou": 0.0491,
+  "raw": "```json\n[{\"box_2d\": [1, 309, 292, 519], \"label\": \"overpass\"}]\n```"
+ },
+ {
+  "image": "00222.jpg",
+  "group": "random",
+  "category": "groundtrackfield",
+  "text": "The green ground track field at the bottom",
+  "pred_box": [
+   496.0,
+   190.0,
+   888.0,
+   852.0
+  ],
+  "gt_xyxy": [
+   149.0,
+   379.0,
+   687.0,
+   734.0
+  ],
+  "iou": 0.8696,
+  "raw": "```json\n[{\"box_2d\": [496, 190, 888, 852], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "20368.jpg",
+  "group": "random",
+  "category": "baseballfield",
+  "text": "The baseball field is above the oval ground track field",
+  "pred_box": [
+   272.0,
+   322.0,
+   339.0,
+   410.0
+  ],
+  "gt_xyxy": [
+   138.0,
+   637.0,
+   182.0,
+   669.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [272, 322, 339, 410], \"label\": \"baseballfield\"}]\n```"
+ },
+ {
+  "image": "14019.jpg",
+  "group": "random",
+  "category": "bridge",
+  "text": "The bridge is on the lower right of the tiny vehicle",
+  "pred_box": [
+   672.0,
+   480.0,
+   882.0,
+   605.0
+  ],
+  "gt_xyxy": [
+   346.0,
+   314.0,
+   509.0,
+   477.0
+  ],
+  "iou": 0.0,
+  "raw": "```json\n[{\"box_2d\": [672, 480, 882, 605], \"label\": \"bridge\"}]\n```"
+ },
+ {
+  "image": "03124.jpg",
+  "group": "random",
+  "category": "stadium",
+  "text": "A stadium has the ground track field in the middle",
+  "pred_box": [
+   152.0,
+   242.0,
+   838.0,
+   712.0
+  ],
+  "gt_xyxy": [
+   114.0,
+   36.0,
+   677.0,
+   759.0
+  ],
+  "iou": 0.5069,
+  "raw": "```json\n[{\"box_2d\": [152, 242, 838, 712], \"label\": \"stadium\"}]\n```"
+ },
+ {
+  "image": "11009.jpg",
+  "group": "random",
+  "category": "storagetank",
+  "text": "A storage tank in the middle",
+  "pred_box": [
+   338.0,
+   228.0,
+   662.0,
+   550.0
+  ],
+  "gt_xyxy": [
+   184.0,
+   278.0,
+   441.0,
+   529.0
+  ],
+  "iou": 0.9587,
+  "raw": "```json\n[{\"box_2d\": [338, 228, 662, 550], \"label\": \"storagetank\"}]\n```"
+ },
+ {
+  "image": "05044.jpg",
+  "group": "random",
+  "category": "trainstation",
+  "text": "A orange and gray train station",
+  "pred_box": [
+   498.0,
+   425.0,
+   662.0,
+   612.0
+  ],
+  "gt_xyxy": [
+   344.0,
+   398.0,
+   502.0,
+   509.0
+  ],
+  "iou": 0.7646,
+  "raw": "```json\n[{\"box_2d\": [498, 425, 662, 612], \"label\": \"trainstation\"}]\n```"
+ },
+ {
+  "image": "00613.jpg",
+  "group": "random",
+  "category": "overpass",
+  "text": "A large gray overpass in the middle",
+  "pred_box": [
+   432.0,
+   110.0,
+   560.0,
+   932.0
+  ],
+  "gt_xyxy": [
+   87.0,
+   346.0,
+   746.0,
+   446.0
+  ],
+  "iou": 0.9745,
+  "raw": "```json\n[{\"box_2d\": [432, 110, 560, 932], \"label\": \"overpass\"}]\n```"
+ },
+ {
+  "image": "13810.jpg",
+  "group": "random",
+  "category": "basketballcourt",
+  "text": "A basketball court is on the upper right of the tennis court in the middle",
+  "pred_box": [
+   302.0,
+   479.0,
+   400.0,
+   609.0
+  ],
+  "gt_xyxy": [
+   384.0,
+   217.0,
+   592.0,
+   450.0
+  ],
+  "iou": 0.1667,
+  "raw": "```json\n[{\"box_2d\": [302, 479, 400, 609], \"label\": \"basketballcourt\"}]\n```"
+ },
+ {
+  "image": "04361.jpg",
+  "group": "random",
+  "category": "groundtrackfield",
+  "text": "The huge ground track field",
+  "pred_box": [
+   139.0,
+   142.0,
+   882.0,
+   812.0
+  ],
+  "gt_xyxy": [
+   117.0,
+   109.0,
+   648.0,
+   718.0
+  ],
+  "iou": 0.9671,
+  "raw": "```json\n[{\"box_2d\": [139, 142, 882, 812], \"label\": \"groundtrackfield\"}]\n```"
+ },
+ {
+  "image": "15844.jpg",
+  "group": "random",
+  "category": "Expressway-Service-area",
+  "text": "A expressway service area on the lower left",
+  "pred_box": [
+   872.0,
+   12.0,
+   908.0,
+   312.0
+  ],
+  "gt_xyxy": [
+   64.0,
+   700.0,
+   236.0,
+   724.0
+  ],
+  "iou": 0.5972,
+  "raw": "```json\n[{\"box_2d\": [872, 12, 908, 312], \"label\": \"Expressway-Service-area\"}]\n```"
+ },
+ {
+  "image": "10234.jpg",
+  "group": "random",
+  "category": "storagetank",
+  "text": "The storage tank is on the upper left of the white and gray vehicle",
+  "pred_box": [
+   170.0,
+   185.0,
+   325.0,
+   360.0
+  ],
+  "gt_xyxy": [
+   146.0,
+   134.0,
+   287.0,
+   261.0
+  ],
+  "iou": 0.9559,
+  "raw": "```json\n[{\"box_2d\": [170, 185, 325, 360], \"label\": \"storagetank\"}]\n```"
+ }
+]

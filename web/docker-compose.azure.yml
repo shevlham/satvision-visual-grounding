@@ -1,0 +1,22 @@
+# Tambahan untuk deploy di VM Azure: HTTPS otomatis lewat Caddy.
+# Pakai bersama berkas utama (tanpa profil gpu/mock, model ada di luar):
+#   docker compose -f docker-compose.yml -f docker-compose.azure.yml up -d --build
+services:
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:?isi DOMAIN di .env (mis. satvision-nama.southeastasia.cloudapp.azure.com)}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - frontend
+
+volumes:
+  caddy-data:
+  caddy-config:
